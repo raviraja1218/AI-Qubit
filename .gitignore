@@ -1,0 +1,35 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Conda / venv
+.env
+.env.*
+*.conda
+*.yml~
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Large data (DO NOT UPLOAD)
+data/synthetic_batch/
+data/raw/
+*.npz
+*.ckpt
+*.h5
+*.pth.old
+
+# Logs & caches
+logs/
+wandb/
+.cache/
+results/temp/
+
+# PDFs & copyrighted material
+raw_pdfs/
+
+# OS
+.DS_Store
+Thumbs.db

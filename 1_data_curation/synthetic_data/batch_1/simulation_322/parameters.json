@@ -1,0 +1,12 @@
+{
+  "simulation_id": 322,
+  "material_system": "Ge/Pb",
+  "nanowire_length_nm": 1500.0,
+  "nanowire_diameter_nm": 30.0,
+  "superconductor_thickness_nm": 10.0,
+  "magnetic_field_T": 1.98,
+  "gate_voltage_V": -0.99,
+  "disorder_parameter_meV": 4.0,
+  "spin_orbit_coupling_meV_nm": 20.0,
+  "chemical_potential_meV": -1.0
+}

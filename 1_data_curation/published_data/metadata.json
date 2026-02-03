@@ -1,0 +1,25 @@
+{
+  "generation_date": "2026-01-26T02:08:15.604331",
+  "total_devices": 50,
+  "material_systems": [
+    "InAs/Al",
+    "Ge/Sn",
+    "InSb/Al"
+  ],
+  "years": [
+    "2023",
+    "2022",
+    "2021",
+    "2020"
+  ],
+  "labs": [
+    "Microsoft Quantum",
+    "TU Delft",
+    "University of Copenhagen",
+    "Princeton"
+  ],
+  "data_sources": [
+    "Literature compilation with synthetic variations"
+  ],
+  "note": "For initial model training. Real experimental data should be added manually."
+}

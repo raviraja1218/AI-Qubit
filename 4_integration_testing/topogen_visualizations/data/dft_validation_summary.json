@@ -1,0 +1,9 @@
+{
+  "n_candidates": 100,
+  "n_validated": 82,
+  "validation_rate_%": 82.0,
+  "mean_z2_error_%": 26.3,
+  "mean_gap_error_%": 11.2,
+  "std_z2_error_%": 129.4,
+  "std_gap_error_%": 10.5
+}

@@ -1,0 +1,23 @@
+{
+  "total_simulations": 500,
+  "topological_count": 367,
+  "avg_T1_ms": 0.05724876077281553,
+  "avg_T2_ms": 0.03174393876589459,
+  "avg_gap_meV": 0.13504061381859178,
+  "material_distribution": {
+    "Ge/Sn": 95,
+    "InSb/Al": 89,
+    "Ge/Al": 89,
+    "Ge/Pb": 82,
+    "InAs/Al": 79,
+    "InAs/Pb": 66
+  },
+  "topological_by_material": {
+    "Ge/Al": 0.898876404494382,
+    "Ge/Pb": 0.8902439024390244,
+    "Ge/Sn": 0.8947368421052632,
+    "InAs/Al": 0.6329113924050633,
+    "InAs/Pb": 0.5606060606060606,
+    "InSb/Al": 0.47191011235955055
+  }
+}

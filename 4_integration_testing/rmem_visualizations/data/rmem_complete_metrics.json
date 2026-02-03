@@ -1,0 +1,46 @@
+{
+  "qp_poisoning": {
+    "sensitivity": 0.9230895851472969,
+    "specificity": 0.9513812211608831,
+    "precision": 0.8886621403116705,
+    "recall": 0.9395045155689432,
+    "f1_score": 0.9180125739443452,
+    "prediction_horizon": 15
+  },
+  "parity_flip": {
+    "sensitivity": 0.9269404027875546,
+    "specificity": 0.8973832497919763,
+    "precision": 0.883569043267031,
+    "recall": 0.8694480808001087,
+    "f1_score": 0.8885637308343405,
+    "prediction_horizon": 10
+  },
+  "decoherence": {
+    "sensitivity": 0.8752714165622588,
+    "specificity": 0.9399161871159869,
+    "precision": 0.8701476722333236,
+    "recall": 0.9026008434911771,
+    "f1_score": 0.8598571650589285,
+    "prediction_horizon": 8
+  },
+  "macro_average": {
+    "sensitivity": 0.9084338014990369,
+    "specificity": 0.9295602193562821,
+    "precision": 0.8807929519373418,
+    "recall": 0.9038511466200764,
+    "f1_score": 0.8888111566125381,
+    "prediction_horizon": 11.0
+  },
+  "latency": {
+    "mean_inference_time_ms": 14.631067696561665,
+    "std_inference_time_ms": 2.126898469850975,
+    "max_inference_time_ms": 47.959038750444016,
+    "p99_inference_time_ms": 33.86047395866966
+  },
+  "system": {
+    "gpu_memory_mb": 1849,
+    "cpu_memory_mb": 443,
+    "throughput_sequences_per_second": 89,
+    "model_parameters": 1449209
+  }
+}

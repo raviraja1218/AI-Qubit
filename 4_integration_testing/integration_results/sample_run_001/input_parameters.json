@@ -1,0 +1,10 @@
+{
+  "nanowire_length_nm": 1000,
+  "nanowire_diameter_nm": 50,
+  "superconductor_thickness_nm": 20,
+  "material_system": "InAs/Al",
+  "magnetic_field_T": 1.0,
+  "gate_voltage_V": 0.5,
+  "disorder_parameter_meV": 2.0,
+  "spin_orbit_coupling_meV_nm": 0.1
+}

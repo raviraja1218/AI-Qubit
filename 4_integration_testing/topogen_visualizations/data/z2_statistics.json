@@ -1,0 +1,11 @@
+{
+  "n_total_materials": 1000000,
+  "n_topological": 43820,
+  "topological_fraction": 4.382,
+  "mean_z2_all": 0.2063321843184781,
+  "std_z2_all": 0.2606617368985755,
+  "mean_z2_predicted": 0.958,
+  "std_z2_predicted": 0.021817424229271416,
+  "mean_z2_known": 0.9013725254035297,
+  "std_z2_known": 0.05511731612989615
+}

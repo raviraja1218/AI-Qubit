@@ -1,0 +1,6 @@
+device_id,nanowire_length_nm,nanowire_diameter_nm,superconductor_thickness_nm,material_system,T1_ms,T2_ms
+dev_001,1000.0,50.0,20.0,InAs/Al,45.2,27.8
+dev_002,800.0,40.0,15.0,Ge/Sn,52.1,31.5
+dev_003,1200.0,60.0,25.0,InSb/Al,38.7,22.4
+dev_004,1500.0,70.0,30.0,InAs/Al,60.3,35.2
+dev_005,900.0,45.0,18.0,Ge/Sn,48.9,29.1

@@ -1,0 +1,83 @@
+{
+  "published_data": {
+    "file_exists": true,
+    "total_devices": 50,
+    "has_required_columns": true,
+    "T1_range": [
+      31.751725671452427,
+      143.8152529575401
+    ],
+    "T2_range": [
+      17.264304460207832,
+      83.20465563953587
+    ],
+    "material_systems": [
+      "InAs/Al",
+      "Ge/Sn",
+      "InSb/Al"
+    ],
+    "completeness_percentage": 100.0
+  },
+  "synthetic_data": {
+    "csv_file_exists": true,
+    "total_simulations_csv": 500,
+    "simulation_directories_count": 500,
+    "directories_have_required_files": true,
+    "topological_fraction": 0.734,
+    "material_systems": [
+      "InAs/Al",
+      "Ge/Pb",
+      "Ge/Sn",
+      "InSb/Al",
+      "Ge/Al",
+      "InAs/Pb"
+    ],
+    "parameter_coverage": 100.0
+  },
+  "transfer_data": {
+    "file_exists": true,
+    "total_samples": 1000,
+    "has_required_columns": true,
+    "T1_range_us": [
+      0.4642784066342885,
+      817.2445597818082
+    ],
+    "T2_range_us": [
+      0.1607116765638434,
+      353.696301793875
+    ],
+    "qubit_types": [
+      "c-shunt",
+      "fluxonium",
+      "transmon"
+    ]
+  },
+  "symlinks": {
+    "data/processed/compiled_devices.csv": {
+      "exists": true,
+      "is_symlink": true,
+      "description": "Published data"
+    },
+    "data/synthetic/batch_1": {
+      "exists": true,
+      "is_symlink": true,
+      "description": "Synthetic data"
+    },
+    "data/transfer/qiskit_coherence.csv": {
+      "exists": false,
+      "is_symlink": false,
+      "description": "Transfer data"
+    }
+  },
+  "criteria": {
+    "published_devices_ge_50": true,
+    "synthetic_simulations_ge_500": true,
+    "simulation_dirs_ge_490": true,
+    "transfer_samples_ge_100": true,
+    "all_symlinks_work": false,
+    "material_diversity_ge_3": true
+  },
+  "passed_criteria": 5,
+  "total_criteria": 6,
+  "overall_validation": "FAIL"
+}

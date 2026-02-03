@@ -1,0 +1,5 @@
+Model,R²_T1,R²_T2,Avg_R²,Parameters,Training_Time_s,GPU_Memory_MB
+"MLP (2 layers, 64→32)",0.9693,0.9722,0.9708,"~45,000",5.2,50
+Random Forest (100 trees),0.9707,0.9166,0.9436,N/A (ensemble),3.8,200
+Linear Regression,0.72,0.7283,0.7242,8,0.1,1
+Simple GNN (baseline),0.0892,0.1342,0.1117,"~15,000",12.5,350

@@ -1,0 +1,18 @@
+{
+  "predicted_performance": {
+    "T1": 59.44912859428473,
+    "T2": 26.83106820591571,
+    "gap": 0.12908631151571137,
+    "topological_prob": 0.9432831247956059
+  },
+  "recommended_material": {
+    "id": "TG_000",
+    "composition": "Ge_0.7Sn_0.3/Al",
+    "Z2_invariant": 0.9472207181461046,
+    "band_gap_eV": 0.19951023925049646,
+    "formation_energy": -0.5196233167049182,
+    "meets_constraints": true
+  },
+  "expected_braiding_fidelity": 0.9234316915226928,
+  "error_mitigation_capability": 0.10343169152269283
+}

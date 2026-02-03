@@ -1,0 +1,24 @@
+{
+  "correlations": {
+    "T1 vs Length": 0.5118097176497137,
+    "T1 vs Disorder": -0.6963448532332436,
+    "T2 vs T1": 0.9752414104561188,
+    "Gap vs B-field": 0.7901990232522099
+  },
+  "constraints": {
+    "t2_lt_t1": true,
+    "t2_reasonable_fraction": 1.0
+  },
+  "data_summary": {
+    "n_devices": 1000,
+    "t1_range": [
+      4.041226201877983,
+      107.402625633135
+    ],
+    "t2_range": [
+      2.294167148167488,
+      79.70448888060628
+    ],
+    "topological_count": 493
+  }
+}

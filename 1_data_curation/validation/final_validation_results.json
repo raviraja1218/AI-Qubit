@@ -1,0 +1,22 @@
+{
+  "results": {
+    "published": {
+      "path": "data/published_devices.csv",
+      "status": "ERROR: Does not exist"
+    },
+    "synthetic_csv": {
+      "path": "data/synthetic_devices.csv",
+      "status": "ERROR: Does not exist"
+    },
+    "synthetic_batch": {
+      "path": "data/synthetic_batch",
+      "status": "ERROR: Does not exist"
+    },
+    "transfer": {
+      "path": "data/qiskit_coherence.csv",
+      "status": "ERROR: Does not exist"
+    }
+  },
+  "phase1_complete": false,
+  "timestamp": "2026-01-26T02:26:21.109720"
+}

@@ -1,0 +1,22 @@
+{
+    "python.defaultInterpreterPath": "~/miniconda3/envs/qubittopoai/bin/python",
+    "python.terminal.activateEnvironment": true,
+    "python.terminal.activateEnvInCurrentTerminal": true,
+    "python.analysis.extraPaths": [
+        "./1_data_curation",
+        "./2_model_development",
+        "./3_training_validation",
+        "./4_integration_testing",
+        "./5_paper_preparation"
+    ],
+    "jupyter.notebookFileRoot": "${workspaceFolder}",
+    "files.exclude": {
+        "**/__pycache__": true,
+        "**/.git": true,
+        "**/.DS_Store": true
+    },
+    "editor.formatOnSave": true,
+    "python.formatting.provider": "black",
+    "python.linting.enabled": true,
+    "python.linting.pylintEnabled": true
+}

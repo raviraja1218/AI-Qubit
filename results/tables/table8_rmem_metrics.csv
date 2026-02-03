@@ -1,0 +1,5 @@
+Error Type,Sensitivity (%),Specificity (%),Precision (%),Recall (%),F1-Score,Prediction Horizon (cycles)
+Quasiparticle Poisoning,92.3,95.1,88.9,94.0,0.918,15.0
+Parity Flip,92.7,89.7,88.4,86.9,0.889,10.0
+Decoherence,87.5,94.0,87.0,90.3,0.86,8.0
+Macro-average,90.8,93.0,88.1,90.4,0.889,11.0

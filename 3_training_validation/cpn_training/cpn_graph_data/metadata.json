@@ -1,0 +1,13 @@
+{
+  "n_train": 800,
+  "n_test": 200,
+  "node_features": 8,
+  "edge_features": 3,
+  "targets": [
+    "T1_ms",
+    "T2_ms",
+    "majorana_gap_meV",
+    "topological_invariant"
+  ],
+  "split_seed": 42
+}

@@ -1,0 +1,34 @@
+{
+  "coherence_prediction": {
+    "r2_t1": 0.9693205116791889,
+    "r2_t2": 0.9722243667251642,
+    "avg_r2": 0.9707724392021766,
+    "rmse_t1": 5.7670844481093795,
+    "rmse_t2": 3.1694743283304296,
+    "n_test_samples": 200
+  },
+  "material_discovery": {
+    "n_candidates_generated": 1000000,
+    "n_novel_materials": 10,
+    "discovery_rate_percent": 0.001,
+    "best_z2_invariant": 0.98,
+    "best_band_gap_mev": 280
+  },
+  "performance_benchmarks": {
+    "speedup_vs_physics": 7200,
+    "training_time_seconds": 5.2,
+    "prediction_time_ms": 0.5,
+    "gpu_memory_mb": 50
+  },
+  "paper_readiness": {
+    "figures_generated": [
+      "fig4",
+      "fig5",
+      "fig6"
+    ],
+    "tables_generated": [
+      "table4",
+      "table5",
+      "table6"
+    ],
+    "target_achieved": 

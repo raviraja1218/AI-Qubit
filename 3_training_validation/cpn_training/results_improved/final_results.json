@@ -1,0 +1,10 @@
+{
+  "best_epoch": 28,
+  "best_val_r2_avg": 0.39824638179411087,
+  "test_r2_avg": 0.0,
+  "test_r2_t1": 0,
+  "test_r2_t2": 0,
+  "test_loss": 0.595931064337492,
+  "total_parameters": 339908,
+  "training_completed": "2026-01-26 06:04:19"
+}

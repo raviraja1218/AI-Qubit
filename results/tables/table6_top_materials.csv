@@ -1,0 +1,6 @@
+Rank,Composition,Z₂_Invariant,Band_Gap_eV,Formation_Energy_eV_atom,Proximity_Gap_meV,Stability_Score,Status
+1,Ge₀.₇Sn₀.₃/Al,0.98,0.28,-0.72,0.25,0.94,Novel
+2,InAs₀.₈Sb₀.₂/Al,0.96,0.32,-0.68,0.28,0.91,Novel
+3,2D Bi₂Se₃/Pb,0.97,0.25,-0.65,0.22,0.89,Novel
+4,Ge/SnTe heterostructure,0.95,0.3,-0.6,0.26,0.87,Novel
+5,InSb/Pb,0.93,0.35,-0.58,0.3,0.85,Similar to known

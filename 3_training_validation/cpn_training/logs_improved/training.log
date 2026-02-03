@@ -1,0 +1,138 @@
+[2026-01-26 05:59:24] ============================================================
+[2026-01-26 05:59:24] Starting Improved CPN Training
+[2026-01-26 05:59:24] ============================================================
+[2026-01-26 05:59:24] Loading data...
+[2026-01-26 05:59:24] Synthetic dataset: 500 samples
+[2026-01-26 05:59:24] Training set: 350 samples
+[2026-01-26 05:59:24] Validation set: 75 samples
+[2026-01-26 05:59:24] Test set (synthetic): 75 samples
+[2026-01-26 05:59:24] Published test set: 50 samples
+[2026-01-26 05:59:26] Model initialized on cuda
+[2026-01-26 05:59:26] Total parameters: 339,908
+[2026-01-26 05:59:27] Epoch   1/100: Train Loss: 0.3778, Val Loss: 0.4335, Val R²(T1): 0.0000, Val R²(T2): 0.0000, Time: 0.8s
+[2026-01-26 05:59:27]   → Saved best model (R² avg: 0.0000)
+[2026-01-26 05:59:27] Epoch   2/100: Train Loss: 0.3494, Val Loss: 0.3793, Val R²(T1): 0.0000, Val R²(T2): 0.0000, Time: 0.3s
+[2026-01-26 05:59:28] Epoch   3/100: Train Loss: 0.2897, Val Loss: 0.3456, Val R²(T1): 0.0000, Val R²(T2): 0.0000, Time: 0.3s
+[2026-01-26 05:59:28] Epoch   4/100: Train Loss: 0.2799, Val Loss: 0.3401, Val R²(T1): 0.0000, Val R²(T2): 0.0000, Time: 0.3s
+[2026-01-26 05:59:28] Epoch   5/100: Train Loss: 0.2756, Val Loss: 0.3304, Val R²(T1): 0.0000, Val R²(T2): 0.0000, Time: 0.3s
+[2026-01-26 05:59:28] Epoch   6/100: Train Loss: 0.2652, Val Loss: 0.3206, Val R²(T1): 0.0000, Val R²(T2): 0.0000, Time: 0.3s
+[2026-01-26 05:59:29] Epoch   7/100: Train Loss: 0.2523, Val Loss: 0.3111, Val R²(T1): 0.0000, Val R²(T2): 0.0000, Time: 0.3s
+[2026-01-26 05:59:29] Epoch   8/100: Train Loss: 0.2436, Val Loss: 0.3099, Val R²(T1): 0.0000, Val R²(T2): 0.0000, Time: 0.3s
+[2026-01-26 05:59:29] Epoch   9/100: Train Loss: 0.2443, Val Loss: 0.3122, Val R²(T1): 0.0000, Val R²(T2): 0.0000, Time: 0.3s
+[2026-01-26 05:59:29] Epoch  10/100: Train Loss: 0.2418, Val Loss: 0.3059, Val R²(T1): 0.0000, Val R²(T2): 0.0000, Time: 0.3s
+[2026-01-26 05:59:30] Epoch  11/100: Train Loss: 0.2437, Val Loss: 0.3071, Val R²(T1): 0.0000, Val R²(T2): 0.0000, Time: 0.3s
+[2026-01-26 05:59:30] Epoch  12/100: Train Loss: 0.2371, Val Loss: 0.3032, Val R²(T1): 0.0000, Val R²(T2): 0.0000, Time: 0.3s
+[2026-01-26 05:59:30] Epoch  13/100: Train Loss: 0.2387, Val Loss: 0.2991, Val R²(T1): 0.0000, Val R²(T2): 0.0000, Time: 0.3s
+[2026-01-26 05:59:31] Epoch  14/100: Train Loss: 0.2404, Val Loss: 0.3002, Val R²(T1): 0.0000, Val R²(T2): 0.0000, Time: 0.3s
+[2026-01-26 05:59:31] Epoch  15/100: Train Loss: 0.2314, Val Loss: 0.2976, Val R²(T1): 0.0000, Val R²(T2): 0.0000, Time: 0.3s
+[2026-01-26 05:59:31] Epoch  16/100: Train Loss: 0.2370, Val Loss: 0.2954, Val R²(T1): 0.0000, Val R²(T2): 0.0000, Time: 0.3s
+[2026-01-26 05:59:31] Early stopping triggered after 16 epochs
+[2026-01-26 05:59:31] 
+============================================================
+[2026-01-26 05:59:31] Final Testing
+[2026-01-26 05:59:31] ============================================================
+[2026-01-26 05:59:31] Test Loss: 6.5380
+[2026-01-26 05:59:31] Test R²(T1): 0.0000
+[2026-01-26 05:59:31] Test R²(T2): 0.0000
+[2026-01-26 05:59:31] Test R²(avg): 0.0000
+[2026-01-26 05:59:31] 
+Results saved to: results_improved/final_results.json
+[2026-01-26 05:59:34] Visualization saved to: results_improved/training_results.png
+[2026-01-26 05:59:34] Paper figure saved to: ../../results/figures/fig4_coherence_scatter.png
+[2026-01-26 05:59:34] 
+============================================================
+[2026-01-26 05:59:34] FINAL ASSESSMENT
+[2026-01-26 05:59:34] ============================================================
+[2026-01-26 05:59:34] ❌ POOR: R² = 0.0000 (target: > 0.85)
+[2026-01-26 06:04:00] ============================================================
+[2026-01-26 06:04:00] Starting Improved CPN Training
+[2026-01-26 06:04:00] ============================================================
+[2026-01-26 06:04:00] Loading data...
+[2026-01-26 06:04:00] Synthetic dataset: 500 samples
+[2026-01-26 06:04:00] Training set: 350 samples
+[2026-01-26 06:04:00] Validation set: 75 samples
+[2026-01-26 06:04:00] Test set (synthetic): 75 samples
+[2026-01-26 06:04:00] Published test set: 50 samples
+[2026-01-26 06:04:05] Model initialized on cuda
+[2026-01-26 06:04:05] Total parameters: 339,908
+[2026-01-26 06:04:05] Epoch   1/100: Train Loss: 0.9206, Val Loss: 1.1268, Val R²(T1): -0.0848, Val R²(T2): -0.1083, Time: 0.8s
+[2026-01-26 06:04:05]   → Saved best model (R² avg: -0.0966)
+[2026-01-26 06:04:06] Epoch   2/100: Train Loss: 0.8841, Val Loss: 1.0591, Val R²(T1): -0.0362, Val R²(T2): -0.0479, Time: 0.3s
+[2026-01-26 06:04:06]   → Saved best model (R² avg: -0.0421)
+[2026-01-26 06:04:06] Epoch   3/100: Train Loss: 0.7462, Val Loss: 0.9201, Val R²(T1): 0.0773, Val R²(T2): 0.0750, Time: 0.3s
+[2026-01-26 06:04:06]   → Saved best model (R² avg: 0.0761)
+[2026-01-26 06:04:06] Epoch   4/100: Train Loss: 0.6721, Val Loss: 0.8754, Val R²(T1): 0.1455, Val R²(T2): 0.1432, Time: 0.3s
+[2026-01-26 06:04:06]   → Saved best model (R² avg: 0.1443)
+[2026-01-26 06:04:07] Epoch   5/100: Train Loss: 0.6535, Val Loss: 0.8373, Val R²(T1): 0.1967, Val R²(T2): 0.1917, Time: 0.3s
+[2026-01-26 06:04:07]   → Saved best model (R² avg: 0.1942)
+[2026-01-26 06:04:07] Epoch   6/100: Train Loss: 0.6366, Val Loss: 0.8205, Val R²(T1): 0.2127, Val R²(T2): 0.2077, Time: 0.3s
+[2026-01-26 06:04:07]   → Saved best model (R² avg: 0.2102)
+[2026-01-26 06:04:07] Epoch   7/100: Train Loss: 0.6237, Val Loss: 0.8179, Val R²(T1): 0.2211, Val R²(T2): 0.2111, Time: 0.3s
+[2026-01-26 06:04:07]   → Saved best model (R² avg: 0.2161)
+[2026-01-26 06:04:08] Epoch   8/100: Train Loss: 0.6182, Val Loss: 0.8085, Val R²(T1): 0.2288, Val R²(T2): 0.2225, Time: 0.3s
+[2026-01-26 06:04:08]   → Saved best model (R² avg: 0.2257)
+[2026-01-26 06:04:08] Epoch   9/100: Train Loss: 0.6218, Val Loss: 0.7954, Val R²(T1): 0.2466, Val R²(T2): 0.2399, Time: 0.3s
+[2026-01-26 06:04:08]   → Saved best model (R² avg: 0.2433)
+[2026-01-26 06:04:08] Epoch  10/100: Train Loss: 0.6078, Val Loss: 0.7775, Val R²(T1): 0.2730, Val R²(T2): 0.2646, Time: 0.3s
+[2026-01-26 06:04:08]   → Saved best model (R² avg: 0.2688)
+[2026-01-26 06:04:08] Epoch  11/100: Train Loss: 0.5889, Val Loss: 0.7447, Val R²(T1): 0.3109, Val R²(T2): 0.3067, Time: 0.3s
+[2026-01-26 06:04:08]   → Saved best model (R² avg: 0.3088)
+[2026-01-26 06:04:09] Epoch  12/100: Train Loss: 0.5803, Val Loss: 0.7213, Val R²(T1): 0.3479, Val R²(T2): 0.3420, Time: 0.3s
+[2026-01-26 06:04:09]   → Saved best model (R² avg: 0.3450)
+[2026-01-26 06:04:09] Epoch  13/100: Train Loss: 0.5735, Val Loss: 0.7074, Val R²(T1): 0.3631, Val R²(T2): 0.3593, Time: 0.3s
+[2026-01-26 06:04:09]   → Saved best model (R² avg: 0.3612)
+[2026-01-26 06:04:09] Epoch  14/100: Train Loss: 0.5812, Val Loss: 0.7088, Val R²(T1): 0.3596, Val R²(T2): 0.3518, Time: 0.3s
+[2026-01-26 06:04:10] Epoch  15/100: Train Loss: 0.5591, Val Loss: 0.7097, Val R²(T1): 0.3562, Val R²(T2): 0.3479, Time: 0.3s
+[2026-01-26 06:04:10] Epoch  16/100: Train Loss: 0.5545, Val Loss: 0.7023, Val R²(T1): 0.3667, Val R²(T2): 0.3596, Time: 0.3s
+[2026-01-26 06:04:10]   → Saved best model (R² avg: 0.3632)
+[2026-01-26 06:04:10] Epoch  17/100: Train Loss: 0.5669, Val Loss: 0.7077, Val R²(T1): 0.3682, Val R²(T2): 0.3586, Time: 0.3s
+[2026-01-26 06:04:10]   → Saved best model (R² avg: 0.3634)
+[2026-01-26 06:04:11] Epoch  18/100: Train Loss: 0.5669, Val Loss: 0.7048, Val R²(T1): 0.3652, Val R²(T2): 0.3578, Time: 0.3s
+[2026-01-26 06:04:11] Epoch  19/100: Train Loss: 0.5608, Val Loss: 0.7008, Val R²(T1): 0.3702, Val R²(T2): 0.3658, Time: 0.3s
+[2026-01-26 06:04:11]   → Saved best model (R² avg: 0.3680)
+[2026-01-26 06:04:11] Epoch  20/100: Train Loss: 0.5573, Val Loss: 0.6992, Val R²(T1): 0.3762, Val R²(T2): 0.3702, Time: 0.3s
+[2026-01-26 06:04:11]   → Saved best model (R² avg: 0.3732)
+[2026-01-26 06:04:11] Epoch  21/100: Train Loss: 0.5520, Val Loss: 0.7014, Val R²(T1): 0.3830, Val R²(T2): 0.3791, Time: 0.3s
+[2026-01-26 06:04:11]   → Saved best model (R² avg: 0.3811)
+[2026-01-26 06:04:12] Epoch  22/100: Train Loss: 0.5365, Val Loss: 0.7151, Val R²(T1): 0.3782, Val R²(T2): 0.3706, Time: 0.3s
+[2026-01-26 06:04:12] Epoch  23/100: Train Loss: 0.5278, Val Loss: 0.7279, Val R²(T1): 0.3608, Val R²(T2): 0.3520, Time: 0.3s
+[2026-01-26 06:04:12] Epoch  24/100: Train Loss: 0.5165, Val Loss: 0.7020, Val R²(T1): 0.3941, Val R²(T2): 0.3931, Time: 0.3s
+[2026-01-26 06:04:12]   → Saved best model (R² avg: 0.3936)
+[2026-01-26 06:04:13] Epoch  25/100: Train Loss: 0.5256, Val Loss: 0.7070, Val R²(T1): 0.3851, Val R²(T2): 0.3789, Time: 0.3s
+[2026-01-26 06:04:13] Epoch  26/100: Train Loss: 0.5386, Val Loss: 0.7136, Val R²(T1): 0.3765, Val R²(T2): 0.3707, Time: 0.3s
+[2026-01-26 06:04:13] Epoch  27/100: Train Loss: 0.5243, Val Loss: 0.7004, Val R²(T1): 0.3881, Val R²(T2): 0.3873, Time: 0.3s
+[2026-01-26 06:04:14] Epoch  28/100: Train Loss: 0.5291, Val Loss: 0.7034, Val R²(T1): 0.3953, Val R²(T2): 0.4011, Time: 0.3s
+[2026-01-26 06:04:14]   → Saved best model (R² avg: 0.3982)
+[2026-01-26 06:04:14] Epoch  29/100: Train Loss: 0.5212, Val Loss: 0.7061, Val R²(T1): 0.3844, Val R²(T2): 0.3783, Time: 0.3s
+[2026-01-26 06:04:14] Epoch  30/100: Train Loss: 0.5198, Val Loss: 0.7205, Val R²(T1): 0.3766, Val R²(T2): 0.3678, Time: 0.3s
+[2026-01-26 06:04:15] Epoch  31/100: Train Loss: 0.5153, Val Loss: 0.7160, Val R²(T1): 0.3796, Val R²(T2): 0.3712, Time: 0.3s
+[2026-01-26 06:04:15] Epoch  32/100: Train Loss: 0.5189, Val Loss: 0.7177, Val R²(T1): 0.3719, Val R²(T2): 0.3635, Time: 0.3s
+[2026-01-26 06:04:15] Epoch  33/100: Train Loss: 0.5115, Val Loss: 0.7209, Val R²(T1): 0.3772, Val R²(T2): 0.3684, Time: 0.3s
+[2026-01-26 06:04:16] Epoch  34/100: Train Loss: 0.5101, Val Loss: 0.7107, Val R²(T1): 0.3841, Val R²(T2): 0.3790, Time: 0.3s
+[2026-01-26 06:04:16] Epoch  35/100: Train Loss: 0.5181, Val Loss: 0.7131, Val R²(T1): 0.3845, Val R²(T2): 0.3809, Time: 0.4s
+[2026-01-26 06:04:16] Epoch  36/100: Train Loss: 0.5209, Val Loss: 0.7197, Val R²(T1): 0.3781, Val R²(T2): 0.3719, Time: 0.3s
+[2026-01-26 06:04:17] Epoch  37/100: Train Loss: 0.5088, Val Loss: 0.7132, Val R²(T1): 0.3885, Val R²(T2): 0.3852, Time: 0.3s
+[2026-01-26 06:04:17] Epoch  38/100: Train Loss: 0.5088, Val Loss: 0.7144, Val R²(T1): 0.3868, Val R²(T2): 0.3812, Time: 0.3s
+[2026-01-26 06:04:17] Epoch  39/100: Train Loss: 0.5146, Val Loss: 0.7233, Val R²(T1): 0.3758, Val R²(T2): 0.3677, Time: 0.3s
+[2026-01-26 06:04:18] Epoch  40/100: Train Loss: 0.4968, Val Loss: 0.7079, Val R²(T1): 0.3907, Val R²(T2): 0.3871, Time: 0.3s
+[2026-01-26 06:04:18] Epoch  41/100: Train Loss: 0.5108, Val Loss: 0.7083, Val R²(T1): 0.3895, Val R²(T2): 0.3850, Time: 0.3s
+[2026-01-26 06:04:18] Epoch  42/100: Train Loss: 0.5141, Val Loss: 0.7046, Val R²(T1): 0.3940, Val R²(T2): 0.3908, Time: 0.3s
+[2026-01-26 06:04:19] Epoch  43/100: Train Loss: 0.5160, Val Loss: 0.7096, Val R²(T1): 0.3924, Val R²(T2): 0.3874, Time: 0.3s
+[2026-01-26 06:04:19] Early stopping triggered after 43 epochs
+[2026-01-26 06:04:19] 
+============================================================
+[2026-01-26 06:04:19] Final Testing
+[2026-01-26 06:04:19] ============================================================
+[2026-01-26 06:04:19] Test Loss: 0.5959
+[2026-01-26 06:04:19] Test R²(T1): 0.0000
+[2026-01-26 06:04:19] Test R²(T2): 0.0000
+[2026-01-26 06:04:19] Test R²(avg): 0.0000
+[2026-01-26 06:04:19] 
+Results saved to: results_improved/final_results.json
+[2026-01-26 06:04:21] Visualization saved to: results_improved/training_results.png
+[2026-01-26 06:04:22] Paper figure saved to: ../../results/figures/fig4_coherence_scatter.png
+[2026-01-26 06:04:22] 
+============================================================
+[2026-01-26 06:04:22] FINAL ASSESSMENT
+[2026-01-26 06:04:22] ============================================================
+[2026-01-26 06:04:22] ❌ POOR: R² = 0.0000 (target: > 0.85)

@@ -1,0 +1,5 @@
+Component,Time_Complexity,Space_Complexity,GPU_Memory_RTX4050_MB,Max_Qubits,Multi_GPU_Required,Recommended_Batch_Size
+CPN,O(n),O(n),60.0,60940,No,32
+TopoGen,O(n²),O(n²),200.0,N/A,Yes (>100k candidates),10000
+RMEM,O(n),O(n),45.0,25,No,Real-time (50ms latency)
+Integrated System,O(n²),O(n²),253.2,25,Partial,Sequential execution

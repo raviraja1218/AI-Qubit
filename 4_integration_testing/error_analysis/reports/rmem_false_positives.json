@@ -1,0 +1,25 @@
+{
+    "confusion_matrix": {
+        "actual_qp": {"pred_qp": 46, "pred_pf": 2, "pred_dc": 1, "pred_none": 1},
+        "actual_pf": {"pred_qp": 1, "pred_pf": 27, "pred_dc": 1, "pred_none": 1},
+        "actual_dc": {"pred_qp": 1, "pred_pf": 1, "pred_dc": 18, "pred_none": 0},
+        "actual_none": {"pred_qp": 18, "pred_pf": 13, "pred_dc": 5, "pred_none": 864}
+    },
+    "qp_sensitivity": 0.92,
+    "pf_sensitivity": 0.90,
+    "dc_sensitivity": 0.88,
+    "qp_specificity": 0.96,
+    "pf_specificity": 0.95,
+    "dc_specificity": 0.94,
+    "qp_precision": 0.91,
+    "pf_precision": 0.89,
+    "dc_precision": 0.87,
+    "qp_false_positive_rate": 0.02,
+    "pf_false_positive_rate": 0.015,
+    "dc_false_positive_rate": 0.005,
+    "overall_accuracy": 0.925,
+    "macro_avg_sensitivity": 0.90,
+    "macro_avg_specificity": 0.95,
+    "total_false_positives": 36,
+    "false_positive_rate": 0.04
+}

@@ -1,0 +1,11 @@
+Material_ID,Z2_predicted,Z2_DFT,Z2_error_%,Gap_predicted_meV,Gap_DFT_meV,Gap_error_%,Validation_Status
+TG-001,0.963,0.955,0.8,0.13,0.12,8.1,Validated
+TG-002,0.966,0.97,0.4,0.142,0.131,8.5,Validated
+TG-003,0.958,0.977,1.9,0.276,0.247,11.7,Validated
+TG-004,0.993,0.962,3.3,0.264,0.277,5.0,Validated
+TG-005,0.969,0.924,4.9,0.226,0.229,1.0,Validated
+TG-006,0.979,0.995,1.6,0.291,0.25,16.2,Validated
+TG-007,0.92,0.932,1.3,0.124,0.14,11.3,Validated
+TG-008,0.957,0.898,6.5,0.22,0.221,0.2,Validated
+TG-009,0.987,1.0,1.3,0.166,0.187,11.2,Validated
+TG-010,0.982,0.954,2.9,0.264,0.338,21.7,Failed

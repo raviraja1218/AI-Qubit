@@ -1,0 +1,10 @@
+{
+  "T1_ms": 2.7901022965777725e-08,
+  "T2_ms": 1.2908219547835455e-08,
+  "majorana_gap_meV": 0.1002178628027045,
+  "topological_invariant": 1.0,
+  "is_topological": true,
+  "quasiparticle_poisoning_rate": 0.0044599424415553346,
+  "coherence_limited_by": "topological_gap",
+  "simulation_success": true
+}

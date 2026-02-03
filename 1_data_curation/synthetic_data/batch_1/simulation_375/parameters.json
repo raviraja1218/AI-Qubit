@@ -1,0 +1,12 @@
+{
+  "simulation_id": 375,
+  "material_system": "Ge/Al",
+  "nanowire_length_nm": 1200.0,
+  "nanowire_diameter_nm": 40.0,
+  "superconductor_thickness_nm": 15.0,
+  "magnetic_field_T": 0.93,
+  "gate_voltage_V": 0.33,
+  "disorder_parameter_meV": 0.0,
+  "spin_orbit_coupling_meV_nm": 20.0,
+  "chemical_potential_meV": -1.0
+}

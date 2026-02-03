@@ -1,0 +1,12 @@
+{
+  "simulation_id": 355,
+  "material_system": "InAs/Pb",
+  "nanowire_length_nm": 800.0,
+  "nanowire_diameter_nm": 20.0,
+  "superconductor_thickness_nm": 30.0,
+  "magnetic_field_T": 1.35,
+  "gate_voltage_V": -0.13,
+  "disorder_parameter_meV": 4.0,
+  "spin_orbit_coupling_meV_nm": 20.0,
+  "chemical_potential_meV": -1.0
+}

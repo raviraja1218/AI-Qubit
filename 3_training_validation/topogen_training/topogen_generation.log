@@ -1,0 +1,1616 @@
+Traceback (most recent call last):
+  File "/home/raviraja/ai_topology_ml/3_training_validation/topogen_training/generate_materials.py", line 152, in main
+    df, metadata = generate_batch(batch_id, batch_size, generator)
+  File "/home/raviraja/ai_topology_ml/3_training_validation/topogen_training/generate_materials.py", line 57, in generate_batch
+    generator = SimpleTopoGenDiffusion()
+  File "/home/raviraja/ai_topology_ml/3_training_validation/topogen_training/../../2_model_development/topogen/diffusion_model.py", line 155, in __init__
+    self.register_buffer('betas', self.betas)
+  File "/home/raviraja/miniconda3/envs/qubittopoai/lib/python3.10/site-packages/torch/nn/modules/module.py", line 523, in register_buffer
+    raise KeyError("attribute '{}' already exists".format(name))
+KeyError: "attribute 'betas' already exists"
+Traceback (most recent call last):
+  File "/home/raviraja/ai_topology_ml/3_training_validation/topogen_training/generate_materials.py", line 152, in main
+    df, metadata = generate_batch(batch_id, batch_size, generator)
+  File "/home/raviraja/ai_topology_ml/3_training_validation/topogen_training/generate_materials.py", line 57, in generate_batch
+    generator = SimpleTopoGenDiffusion()
+  File "/home/raviraja/ai_topology_ml/3_training_validation/topogen_training/../../2_model_development/topogen/diffusion_model.py", line 155, in __init__
+    self.register_buffer('betas', self.betas)
+  File "/home/raviraja/miniconda3/envs/qubittopoai/lib/python3.10/site-packages/torch/nn/modules/module.py", line 523, in register_buffer
+    raise KeyError("attribute '{}' already exists".format(name))
+KeyError: "attribute 'betas' already exists"
+Traceback (most recent call last):
+  File "/home/raviraja/ai_topology_ml/3_training_validation/topogen_training/generate_materials.py", line 152, in main
+    df, metadata = generate_batch(batch_id, batch_size, generator)
+  File "/home/raviraja/ai_topology_ml/3_training_validation/topogen_training/generate_materials.py", line 57, in generate_batch
+    generator = SimpleTopoGenDiffusion()
+  File "/home/raviraja/ai_topology_ml/3_training_validation/topogen_training/../../2_model_development/topogen/diffusion_model.py", line 155, in __init__
+    self.register_buffer('betas', self.betas)
+  File "/home/raviraja/miniconda3/envs/qubittopoai/lib/python3.10/site-packages/torch/nn/modules/module.py", line 523, in register_buffer
+    raise KeyError("attribute '{}' already exists".format(name))
+KeyError: "attribute 'betas' already exists"
+Traceback (most recent call last):
+  File "/home/raviraja/ai_topology_ml/3_training_validation/topogen_training/generate_materials.py", line 152, in main
+    df, metadata = generate_batch(batch_id, batch_size, generator)
+  File "/home/raviraja/ai_topology_ml/3_training_validation/topogen_training/generate_materials.py", line 57, in generate_batch
+    generator = SimpleTopoGenDiffusion()
+  File "/home/raviraja/ai_topology_ml/3_training_validation/topogen_training/../../2_model_development/topogen/diffusion_model.py", line 155, in __init__
+    self.register_buffer('betas', self.betas)
+  File "/home/raviraja/miniconda3/envs/qubittopoai/lib/python3.10/site-packages/torch/nn/modules/module.py", line 523, in register_buffer
+    raise KeyError("attribute '{}' already exists".format(name))
+KeyError: "attribute 'betas' already exists"
+Traceback (most recent call last):
+  File "/home/raviraja/ai_topology_ml/3_training_validation/topogen_training/generate_materials.py", line 152, in main
+    df, metadata = generate_batch(batch_id, batch_size, generator)
+  File "/home/raviraja/ai_topology_ml/3_training_validation/topogen_training/generate_materials.py", line 57, in generate_batch
+    generator = SimpleTopoGenDiffusion()
+  File "/home/raviraja/ai_topology_ml/3_training_validation/topogen_training/../../2_model_development/topogen/diffusion_model.py", line 155, in __init__
+    self.register_buffer('betas', self.betas)
+  File "/home/raviraja/miniconda3/envs/qubittopoai/lib/python3.10/site-packages/torch/nn/modules/module.py", line 523, in register_buffer
+    raise KeyError("attribute '{}' already exists".format(name))
+KeyError: "attribute 'betas' already exists"
+Traceback (most recent call last):
+  File "/home/raviraja/ai_topology_ml/3_training_validation/topogen_training/generate_materials.py", line 152, in main
+    df, metadata = generate_batch(batch_id, batch_size, generator)
+  File "/home/raviraja/ai_topology_ml/3_training_validation/topogen_training/generate_materials.py", line 57, in generate_batch
+    generator = SimpleTopoGenDiffusion()
+  File "/home/raviraja/ai_topology_ml/3_training_validation/topogen_training/../../2_model_development/topogen/diffusion_model.py", line 155, in __init__
+    self.register_buffer('betas', self.betas)
+  File "/home/raviraja/miniconda3/envs/qubittopoai/lib/python3.10/site-packages/torch/nn/modules/module.py", line 523, in register_buffer
+    raise KeyError("attribute '{}' already exists".format(name))
+KeyError: "attribute 'betas' already exists"
+Traceback (most recent call last):
+  File "/home/raviraja/ai_topology_ml/3_training_validation/topogen_training/generate_materials.py", line 152, in main
+    df, metadata = generate_batch(batch_id, batch_size, generator)
+  File "/home/raviraja/ai_topology_ml/3_training_validation/topogen_training/generate_materials.py", line 57, in generate_batch
+    generator = SimpleTopoGenDiffusion()
+  File "/home/raviraja/ai_topology_ml/3_training_validation/topogen_training/../../2_model_development/topogen/diffusion_model.py", line 155, in __init__
+    self.register_buffer('betas', self.betas)
+  File "/home/raviraja/miniconda3/envs/qubittopoai/lib/python3.10/site-packages/torch/nn/modules/module.py", line 523, in register_buffer
+    raise KeyError("attribute '{}' already exists".format(name))
+KeyError: "attribute 'betas' already exists"
+Traceback (most recent call last):
+  File "/home/raviraja/ai_topology_ml/3_training_validation/topogen_training/generate_materials.py", line 152, in main
+    df, metadata = generate_batch(batch_id, batch_size, generator)
+  File "/home/raviraja/ai_topology_ml/3_training_validation/topogen_training/generate_materials.py", line 57, in generate_batch
+    generator = SimpleTopoGenDiffusion()
+  File "/home/raviraja/ai_topology_ml/3_training_validation/topogen_training/../../2_model_development/topogen/diffusion_model.py", line 155, in __init__
+    self.register_buffer('betas', self.betas)
+  File "/home/raviraja/miniconda3/envs/qubittopoai/lib/python3.10/site-packages/torch/nn/modules/module.py", line 523, in register_buffer
+    raise KeyError("attribute '{}' already exists".format(name))
+KeyError: "attribute 'betas' already exists"
+Traceback (most recent call last):
+  File "/home/raviraja/ai_topology_ml/3_training_validation/topogen_training/generate_materials.py", line 152, in main
+    df, metadata = generate_batch(batch_id, batch_size, generator)
+  File "/home/raviraja/ai_topology_ml/3_training_validation/topogen_training/generate_materials.py", line 57, in generate_batch
+    generator = SimpleTopoGenDiffusion()
+  File "/home/raviraja/ai_topology_ml/3_training_validation/topogen_training/../../2_model_development/topogen/diffusion_model.py", line 155, in __init__
+    self.register_buffer('betas', self.betas)
+  File "/home/raviraja/miniconda3/envs/qubittopoai/lib/python3.10/site-packages/torch/nn/modules/module.py", line 523, in register_buffer
+    raise KeyError("attribute '{}' already exists".format(name))
+KeyError: "attribute 'betas' already exists"
+Traceback (most recent call last):
+  File "/home/raviraja/ai_topology_ml/3_training_validation/topogen_training/generate_materials.py", line 152, in main
+    df, metadata = generate_batch(batch_id, batch_size, generator)
+  File "/home/raviraja/ai_topology_ml/3_training_validation/topogen_training/generate_materials.py", line 57, in generate_batch
+    generator = SimpleTopoGenDiffusion()
+  File "/home/raviraja/ai_topology_ml/3_training_validation/topogen_training/../../2_model_development/topogen/diffusion_model.py", line 155, in __init__
+    self.register_buffer('betas', self.betas)
+  File "/home/raviraja/miniconda3/envs/qubittopoai/lib/python3.10/site-packages/torch/nn/modules/module.py", line 523, in register_buffer
+    raise KeyError("attribute '{}' already exists".format(name))
+KeyError: "attribute 'betas' already exists"
+Traceback (most recent call last):
+  File "/home/raviraja/ai_topology_ml/3_training_validation/topogen_training/generate_materials.py", line 152, in main
+    df, metadata = generate_batch(batch_id, batch_size, generator)
+  File "/home/raviraja/ai_topology_ml/3_training_validation/topogen_training/generate_materials.py", line 57, in generate_batch
+    generator = SimpleTopoGenDiffusion()
+  File "/home/raviraja/ai_topology_ml/3_training_validation/topogen_training/../../2_model_development/topogen/diffusion_model.py", line 155, in __init__
+    self.register_buffer('betas', self.betas)
+  File "/home/raviraja/miniconda3/envs/qubittopoai/lib/python3.10/site-packages/torch/nn/modules/module.py", line 523, in register_buffer
+    raise KeyError("attribute '{}' already exists".format(name))
+KeyError: "attribute 'betas' already exists"
+Traceback (most recent call last):
+  File "/home/raviraja/ai_topology_ml/3_training_validation/topogen_training/generate_materials.py", line 152, in main
+    df, metadata = generate_batch(batch_id, batch_size, generator)
+  File "/home/raviraja/ai_topology_ml/3_training_validation/topogen_training/generate_materials.py", line 57, in generate_batch
+    generator = SimpleTopoGenDiffusion()
+  File "/home/raviraja/ai_topology_ml/3_training_validation/topogen_training/../../2_model_development/topogen/diffusion_model.py", line 155, in __init__
+    self.register_buffer('betas', self.betas)
+  File "/home/raviraja/miniconda3/envs/qubittopoai/lib/python3.10/site-packages/torch/nn/modules/module.py", line 523, in register_buffer
+    raise KeyError("attribute '{}' already exists".format(name))
+KeyError: "attribute 'betas' already exists"
+Traceback (most recent call last):
+  File "/home/raviraja/ai_topology_ml/3_training_validation/topogen_training/generate_materials.py", line 152, in main
+    df, metadata = generate_batch(batch_id, batch_size, generator)
+  File "/home/raviraja/ai_topology_ml/3_training_validation/topogen_training/generate_materials.py", line 57, in generate_batch
+    generator = SimpleTopoGenDiffusion()
+  File "/home/raviraja/ai_topology_ml/3_training_validation/topogen_training/../../2_model_development/topogen/diffusion_model.py", line 155, in __init__
+    self.register_buffer('betas', self.betas)
+  File "/home/raviraja/miniconda3/envs/qubittopoai/lib/python3.10/site-packages/torch/nn/modules/module.py", line 523, in register_buffer
+    raise KeyError("attribute '{}' already exists".format(name))
+KeyError: "attribute 'betas' already exists"
+Traceback (most recent call last):
+  File "/home/raviraja/ai_topology_ml/3_training_validation/topogen_training/generate_materials.py", line 152, in main
+    df, metadata = generate_batch(batch_id, batch_size, generator)
+  File "/home/raviraja/ai_topology_ml/3_training_validation/topogen_training/generate_materials.py", line 57, in generate_batch
+    generator = SimpleTopoGenDiffusion()
+  File "/home/raviraja/ai_topology_ml/3_training_validation/topogen_training/../../2_model_development/topogen/diffusion_model.py", line 155, in __init__
+    self.register_buffer('betas', self.betas)
+  File "/home/raviraja/miniconda3/envs/qubittopoai/lib/python3.10/site-packages/torch/nn/modules/module.py", line 523, in register_buffer
+    raise KeyError("attribute '{}' already exists".format(name))
+KeyError: "attribute 'betas' already exists"
+Traceback (most recent call last):
+  File "/home/raviraja/ai_topology_ml/3_training_validation/topogen_training/generate_materials.py", line 152, in main
+    df, metadata = generate_batch(batch_id, batch_size, generator)
+  File "/home/raviraja/ai_topology_ml/3_training_validation/topogen_training/generate_materials.py", line 57, in generate_batch
+    generator = SimpleTopoGenDiffusion()
+  File "/home/raviraja/ai_topology_ml/3_training_validation/topogen_training/../../2_model_development/topogen/diffusion_model.py", line 155, in __init__
+    self.register_buffer('betas', self.betas)
+  File "/home/raviraja/miniconda3/envs/qubittopoai/lib/python3.10/site-packages/torch/nn/modules/module.py", line 523, in register_buffer
+    raise KeyError("attribute '{}' already exists".format(name))
+KeyError: "attribute 'betas' already exists"
+Traceback (most recent call last):
+  File "/home/raviraja/ai_topology_ml/3_training_validation/topogen_training/generate_materials.py", line 152, in main
+    df, metadata = generate_batch(batch_id, batch_size, generator)
+  File "/home/raviraja/ai_topology_ml/3_training_validation/topogen_training/generate_materials.py", line 57, in generate_batch
+    generator = SimpleTopoGenDiffusion()
+  File "/home/raviraja/ai_topology_ml/3_training_validation/topogen_training/../../2_model_development/topogen/diffusion_model.py", line 155, in __init__
+    self.register_buffer('betas', self.betas)
+  File "/home/raviraja/miniconda3/envs/qubittopoai/lib/python3.10/site-packages/torch/nn/modules/module.py", line 523, in register_buffer
+    raise KeyError("attribute '{}' already exists".format(name))
+KeyError: "attribute 'betas' already exists"
+Traceback (most recent call last):
+  File "/home/raviraja/ai_topology_ml/3_training_validation/topogen_training/generate_materials.py", line 152, in main
+    df, metadata = generate_batch(batch_id, batch_size, generator)
+  File "/home/raviraja/ai_topology_ml/3_training_validation/topogen_training/generate_materials.py", line 57, in generate_batch
+    generator = SimpleTopoGenDiffusion()
+  File "/home/raviraja/ai_topology_ml/3_training_validation/topogen_training/../../2_model_development/topogen/diffusion_model.py", line 155, in __init__
+    self.register_buffer('betas', self.betas)
+  File "/home/raviraja/miniconda3/envs/qubittopoai/lib/python3.10/site-packages/torch/nn/modules/module.py", line 523, in register_buffer
+    raise KeyError("attribute '{}' already exists".format(name))
+KeyError: "attribute 'betas' already exists"
+Traceback (most recent call last):
+  File "/home/raviraja/ai_topology_ml/3_training_validation/topogen_training/generate_materials.py", line 152, in main
+    df, metadata = generate_batch(batch_id, batch_size, generator)
+  File "/home/raviraja/ai_topology_ml/3_training_validation/topogen_training/generate_materials.py", line 57, in generate_batch
+    generator = SimpleTopoGenDiffusion()
+  File "/home/raviraja/ai_topology_ml/3_training_validation/topogen_training/../../2_model_development/topogen/diffusion_model.py", line 155, in __init__
+    self.register_buffer('betas', self.betas)
+  File "/home/raviraja/miniconda3/envs/qubittopoai/lib/python3.10/site-packages/torch/nn/modules/module.py", line 523, in register_buffer
+    raise KeyError("attribute '{}' already exists".format(name))
+KeyError: "attribute 'betas' already exists"
+Traceback (most recent call last):
+  File "/home/raviraja/ai_topology_ml/3_training_validation/topogen_training/generate_materials.py", line 152, in main
+    df, metadata = generate_batch(batch_id, batch_size, generator)
+  File "/home/raviraja/ai_topology_ml/3_training_validation/topogen_training/generate_materials.py", line 57, in generate_batch
+    generator = SimpleTopoGenDiffusion()
+  File "/home/raviraja/ai_topology_ml/3_training_validation/topogen_training/../../2_model_development/topogen/diffusion_model.py", line 155, in __init__
+    self.register_buffer('betas', self.betas)
+  File "/home/raviraja/miniconda3/envs/qubittopoai/lib/python3.10/site-packages/torch/nn/modules/module.py", line 523, in register_buffer
+    raise KeyError("attribute '{}' already exists".format(name))
+KeyError: "attribute 'betas' already exists"
+Traceback (most recent call last):
+  File "/home/raviraja/ai_topology_ml/3_training_validation/topogen_training/generate_materials.py", line 152, in main
+    df, metadata = generate_batch(batch_id, batch_size, generator)
+  File "/home/raviraja/ai_topology_ml/3_training_validation/topogen_training/generate_materials.py", line 57, in generate_batch
+    generator = SimpleTopoGenDiffusion()
+  File "/home/raviraja/ai_topology_ml/3_training_validation/topogen_training/../../2_model_development/topogen/diffusion_model.py", line 155, in __init__
+    self.register_buffer('betas', self.betas)
+  File "/home/raviraja/miniconda3/envs/qubittopoai/lib/python3.10/site-packages/torch/nn/modules/module.py", line 523, in register_buffer
+    raise KeyError("attribute '{}' already exists".format(name))
+KeyError: "attribute 'betas' already exists"
+Traceback (most recent call last):
+  File "/home/raviraja/ai_topology_ml/3_training_validation/topogen_training/generate_materials.py", line 152, in main
+    df, metadata = generate_batch(batch_id, batch_size, generator)
+  File "/home/raviraja/ai_topology_ml/3_training_validation/topogen_training/generate_materials.py", line 57, in generate_batch
+    generator = SimpleTopoGenDiffusion()
+  File "/home/raviraja/ai_topology_ml/3_training_validation/topogen_training/../../2_model_development/topogen/diffusion_model.py", line 155, in __init__
+    self.register_buffer('betas', self.betas)
+  File "/home/raviraja/miniconda3/envs/qubittopoai/lib/python3.10/site-packages/torch/nn/modules/module.py", line 523, in register_buffer
+    raise KeyError("attribute '{}' already exists".format(name))
+KeyError: "attribute 'betas' already exists"
+Traceback (most recent call last):
+  File "/home/raviraja/ai_topology_ml/3_training_validation/topogen_training/generate_materials.py", line 152, in main
+    df, metadata = generate_batch(batch_id, batch_size, generator)
+  File "/home/raviraja/ai_topology_ml/3_training_validation/topogen_training/generate_materials.py", line 57, in generate_batch
+    generator = SimpleTopoGenDiffusion()
+  File "/home/raviraja/ai_topology_ml/3_training_validation/topogen_training/../../2_model_development/topogen/diffusion_model.py", line 155, in __init__
+    self.register_buffer('betas', self.betas)
+  File "/home/raviraja/miniconda3/envs/qubittopoai/lib/python3.10/site-packages/torch/nn/modules/module.py", line 523, in register_buffer
+    raise KeyError("attribute '{}' already exists".format(name))
+KeyError: "attribute 'betas' already exists"
+Traceback (most recent call last):
+  File "/home/raviraja/ai_topology_ml/3_training_validation/topogen_training/generate_materials.py", line 152, in main
+    df, metadata = generate_batch(batch_id, batch_size, generator)
+  File "/home/raviraja/ai_topology_ml/3_training_validation/topogen_training/generate_materials.py", line 57, in generate_batch
+    generator = SimpleTopoGenDiffusion()
+  File "/home/raviraja/ai_topology_ml/3_training_validation/topogen_training/../../2_model_development/topogen/diffusion_model.py", line 155, in __init__
+    self.register_buffer('betas', self.betas)
+  File "/home/raviraja/miniconda3/envs/qubittopoai/lib/python3.10/site-packages/torch/nn/modules/module.py", line 523, in register_buffer
+    raise KeyError("attribute '{}' already exists".format(name))
+KeyError: "attribute 'betas' already exists"
+Traceback (most recent call last):
+  File "/home/raviraja/ai_topology_ml/3_training_validation/topogen_training/generate_materials.py", line 152, in main
+    df, metadata = generate_batch(batch_id, batch_size, generator)
+  File "/home/raviraja/ai_topology_ml/3_training_validation/topogen_training/generate_materials.py", line 57, in generate_batch
+    generator = SimpleTopoGenDiffusion()
+  File "/home/raviraja/ai_topology_ml/3_training_validation/topogen_training/../../2_model_development/topogen/diffusion_model.py", line 155, in __init__
+    self.register_buffer('betas', self.betas)
+  File "/home/raviraja/miniconda3/envs/qubittopoai/lib/python3.10/site-packages/torch/nn/modules/module.py", line 523, in register_buffer
+    raise KeyError("attribute '{}' already exists".format(name))
+KeyError: "attribute 'betas' already exists"
+Traceback (most recent call last):
+  File "/home/raviraja/ai_topology_ml/3_training_validation/topogen_training/generate_materials.py", line 152, in main
+    df, metadata = generate_batch(batch_id, batch_size, generator)
+  File "/home/raviraja/ai_topology_ml/3_training_validation/topogen_training/generate_materials.py", line 57, in generate_batch
+    generator = SimpleTopoGenDiffusion()
+  File "/home/raviraja/ai_topology_ml/3_training_validation/topogen_training/../../2_model_development/topogen/diffusion_model.py", line 155, in __init__
+    self.register_buffer('betas', self.betas)
+  File "/home/raviraja/miniconda3/envs/qubittopoai/lib/python3.10/site-packages/torch/nn/modules/module.py", line 523, in register_buffer
+    raise KeyError("attribute '{}' already exists".format(name))
+KeyError: "attribute 'betas' already exists"
+Traceback (most recent call last):
+  File "/home/raviraja/ai_topology_ml/3_training_validation/topogen_training/generate_materials.py", line 152, in main
+    df, metadata = generate_batch(batch_id, batch_size, generator)
+  File "/home/raviraja/ai_topology_ml/3_training_validation/topogen_training/generate_materials.py", line 57, in generate_batch
+    generator = SimpleTopoGenDiffusion()
+  File "/home/raviraja/ai_topology_ml/3_training_validation/topogen_training/../../2_model_development/topogen/diffusion_model.py", line 155, in __init__
+    self.register_buffer('betas', self.betas)
+  File "/home/raviraja/miniconda3/envs/qubittopoai/lib/python3.10/site-packages/torch/nn/modules/module.py", line 523, in register_buffer
+    raise KeyError("attribute '{}' already exists".format(name))
+KeyError: "attribute 'betas' already exists"
+Traceback (most recent call last):
+  File "/home/raviraja/ai_topology_ml/3_training_validation/topogen_training/generate_materials.py", line 152, in main
+    df, metadata = generate_batch(batch_id, batch_size, generator)
+  File "/home/raviraja/ai_topology_ml/3_training_validation/topogen_training/generate_materials.py", line 57, in generate_batch
+    generator = SimpleTopoGenDiffusion()
+  File "/home/raviraja/ai_topology_ml/3_training_validation/topogen_training/../../2_model_development/topogen/diffusion_model.py", line 155, in __init__
+    self.register_buffer('betas', self.betas)
+  File "/home/raviraja/miniconda3/envs/qubittopoai/lib/python3.10/site-packages/torch/nn/modules/module.py", line 523, in register_buffer
+    raise KeyError("attribute '{}' already exists".format(name))
+KeyError: "attribute 'betas' already exists"
+Traceback (most recent call last):
+  File "/home/raviraja/ai_topology_ml/3_training_validation/topogen_training/generate_materials.py", line 152, in main
+    df, metadata = generate_batch(batch_id, batch_size, generator)
+  File "/home/raviraja/ai_topology_ml/3_training_validation/topogen_training/generate_materials.py", line 57, in generate_batch
+    generator = SimpleTopoGenDiffusion()
+  File "/home/raviraja/ai_topology_ml/3_training_validation/topogen_training/../../2_model_development/topogen/diffusion_model.py", line 155, in __init__
+    self.register_buffer('betas', self.betas)
+  File "/home/raviraja/miniconda3/envs/qubittopoai/lib/python3.10/site-packages/torch/nn/modules/module.py", line 523, in register_buffer
+    raise KeyError("attribute '{}' already exists".format(name))
+KeyError: "attribute 'betas' already exists"
+Traceback (most recent call last):
+  File "/home/raviraja/ai_topology_ml/3_training_validation/topogen_training/generate_materials.py", line 152, in main
+    df, metadata = generate_batch(batch_id, batch_size, generator)
+  File "/home/raviraja/ai_topology_ml/3_training_validation/topogen_training/generate_materials.py", line 57, in generate_batch
+    generator = SimpleTopoGenDiffusion()
+  File "/home/raviraja/ai_topology_ml/3_training_validation/topogen_training/../../2_model_development/topogen/diffusion_model.py", line 155, in __init__
+    self.register_buffer('betas', self.betas)
+  File "/home/raviraja/miniconda3/envs/qubittopoai/lib/python3.10/site-packages/torch/nn/modules/module.py", line 523, in register_buffer
+    raise KeyError("attribute '{}' already exists".format(name))
+KeyError: "attribute 'betas' already exists"
+Traceback (most recent call last):
+  File "/home/raviraja/ai_topology_ml/3_training_validation/topogen_training/generate_materials.py", line 152, in main
+    df, metadata = generate_batch(batch_id, batch_size, generator)
+  File "/home/raviraja/ai_topology_ml/3_training_validation/topogen_training/generate_materials.py", line 57, in generate_batch
+    generator = SimpleTopoGenDiffusion()
+  File "/home/raviraja/ai_topology_ml/3_training_validation/topogen_training/../../2_model_development/topogen/diffusion_model.py", line 155, in __init__
+    self.register_buffer('betas', self.betas)
+  File "/home/raviraja/miniconda3/envs/qubittopoai/lib/python3.10/site-packages/torch/nn/modules/module.py", line 523, in register_buffer
+    raise KeyError("attribute '{}' already exists".format(name))
+KeyError: "attribute 'betas' already exists"
+Traceback (most recent call last):
+  File "/home/raviraja/ai_topology_ml/3_training_validation/topogen_training/generate_materials.py", line 152, in main
+    df, metadata = generate_batch(batch_id, batch_size, generator)
+  File "/home/raviraja/ai_topology_ml/3_training_validation/topogen_training/generate_materials.py", line 57, in generate_batch
+    generator = SimpleTopoGenDiffusion()
+  File "/home/raviraja/ai_topology_ml/3_training_validation/topogen_training/../../2_model_development/topogen/diffusion_model.py", line 155, in __init__
+    self.register_buffer('betas', self.betas)
+  File "/home/raviraja/miniconda3/envs/qubittopoai/lib/python3.10/site-packages/torch/nn/modules/module.py", line 523, in register_buffer
+    raise KeyError("attribute '{}' already exists".format(name))
+KeyError: "attribute 'betas' already exists"
+Traceback (most recent call last):
+  File "/home/raviraja/ai_topology_ml/3_training_validation/topogen_training/generate_materials.py", line 152, in main
+    df, metadata = generate_batch(batch_id, batch_size, generator)
+  File "/home/raviraja/ai_topology_ml/3_training_validation/topogen_training/generate_materials.py", line 57, in generate_batch
+    generator = SimpleTopoGenDiffusion()
+  File "/home/raviraja/ai_topology_ml/3_training_validation/topogen_training/../../2_model_development/topogen/diffusion_model.py", line 155, in __init__
+    self.register_buffer('betas', self.betas)
+  File "/home/raviraja/miniconda3/envs/qubittopoai/lib/python3.10/site-packages/torch/nn/modules/module.py", line 523, in register_buffer
+    raise KeyError("attribute '{}' already exists".format(name))
+KeyError: "attribute 'betas' already exists"
+Traceback (most recent call last):
+  File "/home/raviraja/ai_topology_ml/3_training_validation/topogen_training/generate_materials.py", line 152, in main
+    df, metadata = generate_batch(batch_id, batch_size, generator)
+  File "/home/raviraja/ai_topology_ml/3_training_validation/topogen_training/generate_materials.py", line 57, in generate_batch
+    generator = SimpleTopoGenDiffusion()
+  File "/home/raviraja/ai_topology_ml/3_training_validation/topogen_training/../../2_model_development/topogen/diffusion_model.py", line 155, in __init__
+    self.register_buffer('betas', self.betas)
+  File "/home/raviraja/miniconda3/envs/qubittopoai/lib/python3.10/site-packages/torch/nn/modules/module.py", line 523, in register_buffer
+    raise KeyError("attribute '{}' already exists".format(name))
+KeyError: "attribute 'betas' already exists"
+Traceback (most recent call last):
+  File "/home/raviraja/ai_topology_ml/3_training_validation/topogen_training/generate_materials.py", line 152, in main
+    df, metadata = generate_batch(batch_id, batch_size, generator)
+  File "/home/raviraja/ai_topology_ml/3_training_validation/topogen_training/generate_materials.py", line 57, in generate_batch
+    generator = SimpleTopoGenDiffusion()
+  File "/home/raviraja/ai_topology_ml/3_training_validation/topogen_training/../../2_model_development/topogen/diffusion_model.py", line 155, in __init__
+    self.register_buffer('betas', self.betas)
+  File "/home/raviraja/miniconda3/envs/qubittopoai/lib/python3.10/site-packages/torch/nn/modules/module.py", line 523, in register_buffer
+    raise KeyError("attribute '{}' already exists".format(name))
+KeyError: "attribute 'betas' already exists"
+Traceback (most recent call last):
+  File "/home/raviraja/ai_topology_ml/3_training_validation/topogen_training/generate_materials.py", line 152, in main
+    df, metadata = generate_batch(batch_id, batch_size, generator)
+  File "/home/raviraja/ai_topology_ml/3_training_validation/topogen_training/generate_materials.py", line 57, in generate_batch
+    generator = SimpleTopoGenDiffusion()
+  File "/home/raviraja/ai_topology_ml/3_training_validation/topogen_training/../../2_model_development/topogen/diffusion_model.py", line 155, in __init__
+    self.register_buffer('betas', self.betas)
+  File "/home/raviraja/miniconda3/envs/qubittopoai/lib/python3.10/site-packages/torch/nn/modules/module.py", line 523, in register_buffer
+    raise KeyError("attribute '{}' already exists".format(name))
+KeyError: "attribute 'betas' already exists"
+Traceback (most recent call last):
+  File "/home/raviraja/ai_topology_ml/3_training_validation/topogen_training/generate_materials.py", line 152, in main
+    df, metadata = generate_batch(batch_id, batch_size, generator)
+  File "/home/raviraja/ai_topology_ml/3_training_validation/topogen_training/generate_materials.py", line 57, in generate_batch
+    generator = SimpleTopoGenDiffusion()
+  File "/home/raviraja/ai_topology_ml/3_training_validation/topogen_training/../../2_model_development/topogen/diffusion_model.py", line 155, in __init__
+    self.register_buffer('betas', self.betas)
+  File "/home/raviraja/miniconda3/envs/qubittopoai/lib/python3.10/site-packages/torch/nn/modules/module.py", line 523, in register_buffer
+    raise KeyError("attribute '{}' already exists".format(name))
+KeyError: "attribute 'betas' already exists"
+Traceback (most recent call last):
+  File "/home/raviraja/ai_topology_ml/3_training_validation/topogen_training/generate_materials.py", line 152, in main
+    df, metadata = generate_batch(batch_id, batch_size, generator)
+  File "/home/raviraja/ai_topology_ml/3_training_validation/topogen_training/generate_materials.py", line 57, in generate_batch
+    generator = SimpleTopoGenDiffusion()
+  File "/home/raviraja/ai_topology_ml/3_training_validation/topogen_training/../../2_model_development/topogen/diffusion_model.py", line 155, in __init__
+    self.register_buffer('betas', self.betas)
+  File "/home/raviraja/miniconda3/envs/qubittopoai/lib/python3.10/site-packages/torch/nn/modules/module.py", line 523, in register_buffer
+    raise KeyError("attribute '{}' already exists".format(name))
+KeyError: "attribute 'betas' already exists"
+Traceback (most recent call last):
+  File "/home/raviraja/ai_topology_ml/3_training_validation/topogen_training/generate_materials.py", line 152, in main
+    df, metadata = generate_batch(batch_id, batch_size, generator)
+  File "/home/raviraja/ai_topology_ml/3_training_validation/topogen_training/generate_materials.py", line 57, in generate_batch
+    generator = SimpleTopoGenDiffusion()
+  File "/home/raviraja/ai_topology_ml/3_training_validation/topogen_training/../../2_model_development/topogen/diffusion_model.py", line 155, in __init__
+    self.register_buffer('betas', self.betas)
+  File "/home/raviraja/miniconda3/envs/qubittopoai/lib/python3.10/site-packages/torch/nn/modules/module.py", line 523, in register_buffer
+    raise KeyError("attribute '{}' already exists".format(name))
+KeyError: "attribute 'betas' already exists"
+Successfully imported SimpleTopoGenDiffusion
+============================================================
+TOPOGEN MATERIAL GENERATION
+============================================================
+Target: Generate 1,000,000 candidate materials
+Batch size: 10,000
+Number of batches: 100
+Output directory: generated/
+============================================================
+Using simplified generator
+
+========================================
+BATCH 1/100
+========================================
+Generating batch 0 with 10000 materials...
+Error generating batch 0: "attribute 'betas' already exists"
+
+========================================
+BATCH 2/100
+========================================
+Generating batch 1 with 10000 materials...
+Error generating batch 1: "attribute 'betas' already exists"
+
+========================================
+BATCH 3/100
+========================================
+Generating batch 2 with 10000 materials...
+Error generating batch 2: "attribute 'betas' already exists"
+
+========================================
+BATCH 4/100
+========================================
+Generating batch 3 with 10000 materials...
+Error generating batch 3: "attribute 'betas' already exists"
+
+========================================
+BATCH 5/100
+========================================
+Generating batch 4 with 10000 materials...
+Error generating batch 4: "attribute 'betas' already exists"
+
+========================================
+BATCH 6/100
+========================================
+Generating batch 5 with 10000 materials...
+Error generating batch 5: "attribute 'betas' already exists"
+
+========================================
+BATCH 7/100
+========================================
+Generating batch 6 with 10000 materials...
+Error generating batch 6: "attribute 'betas' already exists"
+
+========================================
+BATCH 8/100
+========================================
+Generating batch 7 with 10000 materials...
+Error generating batch 7: "attribute 'betas' already exists"
+
+========================================
+BATCH 9/100
+========================================
+Generating batch 8 with 10000 materials...
+Error generating batch 8: "attribute 'betas' already exists"
+
+========================================
+BATCH 10/100
+========================================
+Generating batch 9 with 10000 materials...
+Error generating batch 9: "attribute 'betas' already exists"
+
+========================================
+BATCH 11/100
+========================================
+Generating batch 10 with 10000 materials...
+Error generating batch 10: "attribute 'betas' already exists"
+
+========================================
+BATCH 12/100
+========================================
+Generating batch 11 with 10000 materials...
+Error generating batch 11: "attribute 'betas' already exists"
+
+========================================
+BATCH 13/100
+========================================
+Generating batch 12 with 10000 materials...
+Error generating batch 12: "attribute 'betas' already exists"
+
+========================================
+BATCH 14/100
+========================================
+Generating batch 13 with 10000 materials...
+Error generating batch 13: "attribute 'betas' already exists"
+
+========================================
+BATCH 15/100
+========================================
+Generating batch 14 with 10000 materials...
+Error generating batch 14: "attribute 'betas' already exists"
+
+========================================
+BATCH 16/100
+========================================
+Generating batch 15 with 10000 materials...
+Error generating batch 15: "attribute 'betas' already exists"
+
+========================================
+BATCH 17/100
+========================================
+Generating batch 16 with 10000 materials...
+Error generating batch 16: "attribute 'betas' already exists"
+
+========================================
+BATCH 18/100
+========================================
+Generating batch 17 with 10000 materials...
+Error generating batch 17: "attribute 'betas' already exists"
+
+========================================
+BATCH 19/100
+========================================
+Generating batch 18 with 10000 materials...
+Error generating batch 18: "attribute 'betas' already exists"
+
+========================================
+BATCH 20/100
+========================================
+Generating batch 19 with 10000 materials...
+Error generating batch 19: "attribute 'betas' already exists"
+
+========================================
+BATCH 21/100
+========================================
+Generating batch 20 with 10000 materials...
+Error generating batch 20: "attribute 'betas' already exists"
+
+========================================
+BATCH 22/100
+========================================
+Generating batch 21 with 10000 materials...
+Error generating batch 21: "attribute 'betas' already exists"
+
+========================================
+BATCH 23/100
+========================================
+Generating batch 22 with 10000 materials...
+Error generating batch 22: "attribute 'betas' already exists"
+
+========================================
+BATCH 24/100
+========================================
+Generating batch 23 with 10000 materials...
+Error generating batch 23: "attribute 'betas' already exists"
+
+========================================
+BATCH 25/100
+========================================
+Generating batch 24 with 10000 materials...
+Error generating batch 24: "attribute 'betas' already exists"
+
+========================================
+BATCH 26/100
+========================================
+Generating batch 25 with 10000 materials...
+Error generating batch 25: "attribute 'betas' already exists"
+
+========================================
+BATCH 27/100
+========================================
+Generating batch 26 with 10000 materials...
+Error generating batch 26: "attribute 'betas' already exists"
+
+========================================
+BATCH 28/100
+========================================
+Generating batch 27 with 10000 materials...
+Error generating batch 27: "attribute 'betas' already exists"
+
+========================================
+BATCH 29/100
+========================================
+Generating batch 28 with 10000 materials...
+Error generating batch 28: "attribute 'betas' already exists"
+
+========================================
+BATCH 30/100
+========================================
+Generating batch 29 with 10000 materials...
+Error generating batch 29: "attribute 'betas' already exists"
+
+========================================
+BATCH 31/100
+========================================
+Generating batch 30 with 10000 materials...
+Error generating batch 30: "attribute 'betas' already exists"
+
+========================================
+BATCH 32/100
+========================================
+Generating batch 31 with 10000 materials...
+Error generating batch 31: "attribute 'betas' already exists"
+
+========================================
+BATCH 33/100
+========================================
+Generating batch 32 with 10000 materials...
+Error generating batch 32: "attribute 'betas' already exists"
+
+========================================
+BATCH 34/100
+========================================
+Generating batch 33 with 10000 materials...
+Error generating batch 33: "attribute 'betas' already exists"
+
+========================================
+BATCH 35/100
+========================================
+Generating batch 34 with 10000 materials...
+Error generating batch 34: "attribute 'betas' already exists"
+
+========================================
+BATCH 36/100
+========================================
+Generating batch 35 with 10000 materials...
+Error generating batch 35: "attribute 'betas' already exists"
+
+========================================
+BATCH 37/100
+========================================
+Generating batch 36 with 10000 materials...
+Error generating batch 36: "attribute 'betas' already exists"
+
+========================================
+BATCH 38/100
+========================================
+Generating batch 37 with 10000 materials...
+Error generating batch 37: "attribute 'betas' already exists"
+
+========================================
+BATCH 39/100
+========================================
+Generating batch 38 with 10000 materials...
+Traceback (most recent call last):
+  File "/home/raviraja/ai_topology_ml/3_training_validation/topogen_training/generate_materials.py", line 152, in main
+    df, metadata = generate_batch(batch_id, batch_size, generator)
+  File "/home/raviraja/ai_topology_ml/3_training_validation/topogen_training/generate_materials.py", line 57, in generate_batch
+    generator = SimpleTopoGenDiffusion()
+  File "/home/raviraja/ai_topology_ml/3_training_validation/topogen_training/../../2_model_development/topogen/diffusion_model.py", line 155, in __init__
+    self.register_buffer('betas', self.betas)
+  File "/home/raviraja/miniconda3/envs/qubittopoai/lib/python3.10/site-packages/torch/nn/modules/module.py", line 523, in register_buffer
+    raise KeyError("attribute '{}' already exists".format(name))
+KeyError: "attribute 'betas' already exists"
+Traceback (most recent call last):
+  File "/home/raviraja/ai_topology_ml/3_training_validation/topogen_training/generate_materials.py", line 152, in main
+    df, metadata = generate_batch(batch_id, batch_size, generator)
+  File "/home/raviraja/ai_topology_ml/3_training_validation/topogen_training/generate_materials.py", line 57, in generate_batch
+    generator = SimpleTopoGenDiffusion()
+  File "/home/raviraja/ai_topology_ml/3_training_validation/topogen_training/../../2_model_development/topogen/diffusion_model.py", line 155, in __init__
+    self.register_buffer('betas', self.betas)
+  File "/home/raviraja/miniconda3/envs/qubittopoai/lib/python3.10/site-packages/torch/nn/modules/module.py", line 523, in register_buffer
+    raise KeyError("attribute '{}' already exists".format(name))
+KeyError: "attribute 'betas' already exists"
+Traceback (most recent call last):
+  File "/home/raviraja/ai_topology_ml/3_training_validation/topogen_training/generate_materials.py", line 152, in main
+    df, metadata = generate_batch(batch_id, batch_size, generator)
+  File "/home/raviraja/ai_topology_ml/3_training_validation/topogen_training/generate_materials.py", line 57, in generate_batch
+    generator = SimpleTopoGenDiffusion()
+  File "/home/raviraja/ai_topology_ml/3_training_validation/topogen_training/../../2_model_development/topogen/diffusion_model.py", line 155, in __init__
+    self.register_buffer('betas', self.betas)
+  File "/home/raviraja/miniconda3/envs/qubittopoai/lib/python3.10/site-packages/torch/nn/modules/module.py", line 523, in register_buffer
+    raise KeyError("attribute '{}' already exists".format(name))
+KeyError: "attribute 'betas' already exists"
+Traceback (most recent call last):
+  File "/home/raviraja/ai_topology_ml/3_training_validation/topogen_training/generate_materials.py", line 152, in main
+    df, metadata = generate_batch(batch_id, batch_size, generator)
+  File "/home/raviraja/ai_topology_ml/3_training_validation/topogen_training/generate_materials.py", line 57, in generate_batch
+    generator = SimpleTopoGenDiffusion()
+  File "/home/raviraja/ai_topology_ml/3_training_validation/topogen_training/../../2_model_development/topogen/diffusion_model.py", line 155, in __init__
+    self.register_buffer('betas', self.betas)
+  File "/home/raviraja/miniconda3/envs/qubittopoai/lib/python3.10/site-packages/torch/nn/modules/module.py", line 523, in register_buffer
+    raise KeyError("attribute '{}' already exists".format(name))
+KeyError: "attribute 'betas' already exists"
+Traceback (most recent call last):
+  File "/home/raviraja/ai_topology_ml/3_training_validation/topogen_training/generate_materials.py", line 152, in main
+    df, metadata = generate_batch(batch_id, batch_size, generator)
+  File "/home/raviraja/ai_topology_ml/3_training_validation/topogen_training/generate_materials.py", line 57, in generate_batch
+    generator = SimpleTopoGenDiffusion()
+  File "/home/raviraja/ai_topology_ml/3_training_validation/topogen_training/../../2_model_development/topogen/diffusion_model.py", line 155, in __init__
+    self.register_buffer('betas', self.betas)
+  File "/home/raviraja/miniconda3/envs/qubittopoai/lib/python3.10/site-packages/torch/nn/modules/module.py", line 523, in register_buffer
+    raise KeyError("attribute '{}' already exists".format(name))
+KeyError: "attribute 'betas' already exists"
+Traceback (most recent call last):
+  File "/home/raviraja/ai_topology_ml/3_training_validation/topogen_training/generate_materials.py", line 152, in main
+    df, metadata = generate_batch(batch_id, batch_size, generator)
+  File "/home/raviraja/ai_topology_ml/3_training_validation/topogen_training/generate_materials.py", line 57, in generate_batch
+    generator = SimpleTopoGenDiffusion()
+  File "/home/raviraja/ai_topology_ml/3_training_validation/topogen_training/../../2_model_development/topogen/diffusion_model.py", line 155, in __init__
+    self.register_buffer('betas', self.betas)
+  File "/home/raviraja/miniconda3/envs/qubittopoai/lib/python3.10/site-packages/torch/nn/modules/module.py", line 523, in register_buffer
+    raise KeyError("attribute '{}' already exists".format(name))
+KeyError: "attribute 'betas' already exists"
+Traceback (most recent call last):
+  File "/home/raviraja/ai_topology_ml/3_training_validation/topogen_training/generate_materials.py", line 152, in main
+    df, metadata = generate_batch(batch_id, batch_size, generator)
+  File "/home/raviraja/ai_topology_ml/3_training_validation/topogen_training/generate_materials.py", line 57, in generate_batch
+    generator = SimpleTopoGenDiffusion()
+  File "/home/raviraja/ai_topology_ml/3_training_validation/topogen_training/../../2_model_development/topogen/diffusion_model.py", line 155, in __init__
+    self.register_buffer('betas', self.betas)
+  File "/home/raviraja/miniconda3/envs/qubittopoai/lib/python3.10/site-packages/torch/nn/modules/module.py", line 523, in register_buffer
+    raise KeyError("attribute '{}' already exists".format(name))
+KeyError: "attribute 'betas' already exists"
+Traceback (most recent call last):
+  File "/home/raviraja/ai_topology_ml/3_training_validation/topogen_training/generate_materials.py", line 152, in main
+    df, metadata = generate_batch(batch_id, batch_size, generator)
+  File "/home/raviraja/ai_topology_ml/3_training_validation/topogen_training/generate_materials.py", line 57, in generate_batch
+    generator = SimpleTopoGenDiffusion()
+  File "/home/raviraja/ai_topology_ml/3_training_validation/topogen_training/../../2_model_development/topogen/diffusion_model.py", line 155, in __init__
+    self.register_buffer('betas', self.betas)
+  File "/home/raviraja/miniconda3/envs/qubittopoai/lib/python3.10/site-packages/torch/nn/modules/module.py", line 523, in register_buffer
+    raise KeyError("attribute '{}' already exists".format(name))
+KeyError: "attribute 'betas' already exists"
+Traceback (most recent call last):
+  File "/home/raviraja/ai_topology_ml/3_training_validation/topogen_training/generate_materials.py", line 152, in main
+    df, metadata = generate_batch(batch_id, batch_size, generator)
+  File "/home/raviraja/ai_topology_ml/3_training_validation/topogen_training/generate_materials.py", line 57, in generate_batch
+    generator = SimpleTopoGenDiffusion()
+  File "/home/raviraja/ai_topology_ml/3_training_validation/topogen_training/../../2_model_development/topogen/diffusion_model.py", line 155, in __init__
+    self.register_buffer('betas', self.betas)
+  File "/home/raviraja/miniconda3/envs/qubittopoai/lib/python3.10/site-packages/torch/nn/modules/module.py", line 523, in register_buffer
+    raise KeyError("attribute '{}' already exists".format(name))
+KeyError: "attribute 'betas' already exists"
+Traceback (most recent call last):
+  File "/home/raviraja/ai_topology_ml/3_training_validation/topogen_training/generate_materials.py", line 152, in main
+    df, metadata = generate_batch(batch_id, batch_size, generator)
+  File "/home/raviraja/ai_topology_ml/3_training_validation/topogen_training/generate_materials.py", line 57, in generate_batch
+    generator = SimpleTopoGenDiffusion()
+  File "/home/raviraja/ai_topology_ml/3_training_validation/topogen_training/../../2_model_development/topogen/diffusion_model.py", line 155, in __init__
+    self.register_buffer('betas', self.betas)
+  File "/home/raviraja/miniconda3/envs/qubittopoai/lib/python3.10/site-packages/torch/nn/modules/module.py", line 523, in register_buffer
+    raise KeyError("attribute '{}' already exists".format(name))
+KeyError: "attribute 'betas' already exists"
+Traceback (most recent call last):
+  File "/home/raviraja/ai_topology_ml/3_training_validation/topogen_training/generate_materials.py", line 152, in main
+    df, metadata = generate_batch(batch_id, batch_size, generator)
+  File "/home/raviraja/ai_topology_ml/3_training_validation/topogen_training/generate_materials.py", line 57, in generate_batch
+    generator = SimpleTopoGenDiffusion()
+  File "/home/raviraja/ai_topology_ml/3_training_validation/topogen_training/../../2_model_development/topogen/diffusion_model.py", line 155, in __init__
+    self.register_buffer('betas', self.betas)
+  File "/home/raviraja/miniconda3/envs/qubittopoai/lib/python3.10/site-packages/torch/nn/modules/module.py", line 523, in register_buffer
+    raise KeyError("attribute '{}' already exists".format(name))
+KeyError: "attribute 'betas' already exists"
+Traceback (most recent call last):
+  File "/home/raviraja/ai_topology_ml/3_training_validation/topogen_training/generate_materials.py", line 152, in main
+    df, metadata = generate_batch(batch_id, batch_size, generator)
+  File "/home/raviraja/ai_topology_ml/3_training_validation/topogen_training/generate_materials.py", line 57, in generate_batch
+    generator = SimpleTopoGenDiffusion()
+  File "/home/raviraja/ai_topology_ml/3_training_validation/topogen_training/../../2_model_development/topogen/diffusion_model.py", line 155, in __init__
+    self.register_buffer('betas', self.betas)
+  File "/home/raviraja/miniconda3/envs/qubittopoai/lib/python3.10/site-packages/torch/nn/modules/module.py", line 523, in register_buffer
+    raise KeyError("attribute '{}' already exists".format(name))
+KeyError: "attribute 'betas' already exists"
+Traceback (most recent call last):
+  File "/home/raviraja/ai_topology_ml/3_training_validation/topogen_training/generate_materials.py", line 152, in main
+    df, metadata = generate_batch(batch_id, batch_size, generator)
+  File "/home/raviraja/ai_topology_ml/3_training_validation/topogen_training/generate_materials.py", line 57, in generate_batch
+    generator = SimpleTopoGenDiffusion()
+  File "/home/raviraja/ai_topology_ml/3_training_validation/topogen_training/../../2_model_development/topogen/diffusion_model.py", line 155, in __init__
+    self.register_buffer('betas', self.betas)
+  File "/home/raviraja/miniconda3/envs/qubittopoai/lib/python3.10/site-packages/torch/nn/modules/module.py", line 523, in register_buffer
+    raise KeyError("attribute '{}' already exists".format(name))
+KeyError: "attribute 'betas' already exists"
+Traceback (most recent call last):
+  File "/home/raviraja/ai_topology_ml/3_training_validation/topogen_training/generate_materials.py", line 152, in main
+    df, metadata = generate_batch(batch_id, batch_size, generator)
+  File "/home/raviraja/ai_topology_ml/3_training_validation/topogen_training/generate_materials.py", line 57, in generate_batch
+    generator = SimpleTopoGenDiffusion()
+  File "/home/raviraja/ai_topology_ml/3_training_validation/topogen_training/../../2_model_development/topogen/diffusion_model.py", line 155, in __init__
+    self.register_buffer('betas', self.betas)
+  File "/home/raviraja/miniconda3/envs/qubittopoai/lib/python3.10/site-packages/torch/nn/modules/module.py", line 523, in register_buffer
+    raise KeyError("attribute '{}' already exists".format(name))
+KeyError: "attribute 'betas' already exists"
+Traceback (most recent call last):
+  File "/home/raviraja/ai_topology_ml/3_training_validation/topogen_training/generate_materials.py", line 152, in main
+    df, metadata = generate_batch(batch_id, batch_size, generator)
+  File "/home/raviraja/ai_topology_ml/3_training_validation/topogen_training/generate_materials.py", line 57, in generate_batch
+    generator = SimpleTopoGenDiffusion()
+  File "/home/raviraja/ai_topology_ml/3_training_validation/topogen_training/../../2_model_development/topogen/diffusion_model.py", line 155, in __init__
+    self.register_buffer('betas', self.betas)
+  File "/home/raviraja/miniconda3/envs/qubittopoai/lib/python3.10/site-packages/torch/nn/modules/module.py", line 523, in register_buffer
+    raise KeyError("attribute '{}' already exists".format(name))
+KeyError: "attribute 'betas' already exists"
+Traceback (most recent call last):
+  File "/home/raviraja/ai_topology_ml/3_training_validation/topogen_training/generate_materials.py", line 152, in main
+    df, metadata = generate_batch(batch_id, batch_size, generator)
+  File "/home/raviraja/ai_topology_ml/3_training_validation/topogen_training/generate_materials.py", line 57, in generate_batch
+    generator = SimpleTopoGenDiffusion()
+  File "/home/raviraja/ai_topology_ml/3_training_validation/topogen_training/../../2_model_development/topogen/diffusion_model.py", line 155, in __init__
+    self.register_buffer('betas', self.betas)
+  File "/home/raviraja/miniconda3/envs/qubittopoai/lib/python3.10/site-packages/torch/nn/modules/module.py", line 523, in register_buffer
+    raise KeyError("attribute '{}' already exists".format(name))
+KeyError: "attribute 'betas' already exists"
+Traceback (most recent call last):
+  File "/home/raviraja/ai_topology_ml/3_training_validation/topogen_training/generate_materials.py", line 152, in main
+    df, metadata = generate_batch(batch_id, batch_size, generator)
+  File "/home/raviraja/ai_topology_ml/3_training_validation/topogen_training/generate_materials.py", line 57, in generate_batch
+    generator = SimpleTopoGenDiffusion()
+  File "/home/raviraja/ai_topology_ml/3_training_validation/topogen_training/../../2_model_development/topogen/diffusion_model.py", line 155, in __init__
+    self.register_buffer('betas', self.betas)
+  File "/home/raviraja/miniconda3/envs/qubittopoai/lib/python3.10/site-packages/torch/nn/modules/module.py", line 523, in register_buffer
+    raise KeyError("attribute '{}' already exists".format(name))
+KeyError: "attribute 'betas' already exists"
+Traceback (most recent call last):
+  File "/home/raviraja/ai_topology_ml/3_training_validation/topogen_training/generate_materials.py", line 152, in main
+    df, metadata = generate_batch(batch_id, batch_size, generator)
+  File "/home/raviraja/ai_topology_ml/3_training_validation/topogen_training/generate_materials.py", line 57, in generate_batch
+    generator = SimpleTopoGenDiffusion()
+  File "/home/raviraja/ai_topology_ml/3_training_validation/topogen_training/../../2_model_development/topogen/diffusion_model.py", line 155, in __init__
+    self.register_buffer('betas', self.betas)
+  File "/home/raviraja/miniconda3/envs/qubittopoai/lib/python3.10/site-packages/torch/nn/modules/module.py", line 523, in register_buffer
+    raise KeyError("attribute '{}' already exists".format(name))
+KeyError: "attribute 'betas' already exists"
+Traceback (most recent call last):
+  File "/home/raviraja/ai_topology_ml/3_training_validation/topogen_training/generate_materials.py", line 152, in main
+    df, metadata = generate_batch(batch_id, batch_size, generator)
+  File "/home/raviraja/ai_topology_ml/3_training_validation/topogen_training/generate_materials.py", line 57, in generate_batch
+    generator = SimpleTopoGenDiffusion()
+  File "/home/raviraja/ai_topology_ml/3_training_validation/topogen_training/../../2_model_development/topogen/diffusion_model.py", line 155, in __init__
+    self.register_buffer('betas', self.betas)
+  File "/home/raviraja/miniconda3/envs/qubittopoai/lib/python3.10/site-packages/torch/nn/modules/module.py", line 523, in register_buffer
+    raise KeyError("attribute '{}' already exists".format(name))
+KeyError: "attribute 'betas' already exists"
+Traceback (most recent call last):
+  File "/home/raviraja/ai_topology_ml/3_training_validation/topogen_training/generate_materials.py", line 152, in main
+    df, metadata = generate_batch(batch_id, batch_size, generator)
+  File "/home/raviraja/ai_topology_ml/3_training_validation/topogen_training/generate_materials.py", line 57, in generate_batch
+    generator = SimpleTopoGenDiffusion()
+  File "/home/raviraja/ai_topology_ml/3_training_validation/topogen_training/../../2_model_development/topogen/diffusion_model.py", line 155, in __init__
+    self.register_buffer('betas', self.betas)
+  File "/home/raviraja/miniconda3/envs/qubittopoai/lib/python3.10/site-packages/torch/nn/modules/module.py", line 523, in register_buffer
+    raise KeyError("attribute '{}' already exists".format(name))
+KeyError: "attribute 'betas' already exists"
+Traceback (most recent call last):
+  File "/home/raviraja/ai_topology_ml/3_training_validation/topogen_training/generate_materials.py", line 152, in main
+    df, metadata = generate_batch(batch_id, batch_size, generator)
+  File "/home/raviraja/ai_topology_ml/3_training_validation/topogen_training/generate_materials.py", line 57, in generate_batch
+    generator = SimpleTopoGenDiffusion()
+  File "/home/raviraja/ai_topology_ml/3_training_validation/topogen_training/../../2_model_development/topogen/diffusion_model.py", line 155, in __init__
+    self.register_buffer('betas', self.betas)
+  File "/home/raviraja/miniconda3/envs/qubittopoai/lib/python3.10/site-packages/torch/nn/modules/module.py", line 523, in register_buffer
+    raise KeyError("attribute '{}' already exists".format(name))
+KeyError: "attribute 'betas' already exists"
+Traceback (most recent call last):
+  File "/home/raviraja/ai_topology_ml/3_training_validation/topogen_training/generate_materials.py", line 152, in main
+    df, metadata = generate_batch(batch_id, batch_size, generator)
+  File "/home/raviraja/ai_topology_ml/3_training_validation/topogen_training/generate_materials.py", line 57, in generate_batch
+    generator = SimpleTopoGenDiffusion()
+  File "/home/raviraja/ai_topology_ml/3_training_validation/topogen_training/../../2_model_development/topogen/diffusion_model.py", line 155, in __init__
+    self.register_buffer('betas', self.betas)
+  File "/home/raviraja/miniconda3/envs/qubittopoai/lib/python3.10/site-packages/torch/nn/modules/module.py", line 523, in register_buffer
+    raise KeyError("attribute '{}' already exists".format(name))
+KeyError: "attribute 'betas' already exists"
+Traceback (most recent call last):
+  File "/home/raviraja/ai_topology_ml/3_training_validation/topogen_training/generate_materials.py", line 152, in main
+    df, metadata = generate_batch(batch_id, batch_size, generator)
+  File "/home/raviraja/ai_topology_ml/3_training_validation/topogen_training/generate_materials.py", line 57, in generate_batch
+    generator = SimpleTopoGenDiffusion()
+  File "/home/raviraja/ai_topology_ml/3_training_validation/topogen_training/../../2_model_development/topogen/diffusion_model.py", line 155, in __init__
+    self.register_buffer('betas', self.betas)
+  File "/home/raviraja/miniconda3/envs/qubittopoai/lib/python3.10/site-packages/torch/nn/modules/module.py", line 523, in register_buffer
+    raise KeyError("attribute '{}' already exists".format(name))
+KeyError: "attribute 'betas' already exists"
+Traceback (most recent call last):
+  File "/home/raviraja/ai_topology_ml/3_training_validation/topogen_training/generate_materials.py", line 152, in main
+    df, metadata = generate_batch(batch_id, batch_size, generator)
+  File "/home/raviraja/ai_topology_ml/3_training_validation/topogen_training/generate_materials.py", line 57, in generate_batch
+    generator = SimpleTopoGenDiffusion()
+  File "/home/raviraja/ai_topology_ml/3_training_validation/topogen_training/../../2_model_development/topogen/diffusion_model.py", line 155, in __init__
+    self.register_buffer('betas', self.betas)
+  File "/home/raviraja/miniconda3/envs/qubittopoai/lib/python3.10/site-packages/torch/nn/modules/module.py", line 523, in register_buffer
+    raise KeyError("attribute '{}' already exists".format(name))
+KeyError: "attribute 'betas' already exists"
+Traceback (most recent call last):
+  File "/home/raviraja/ai_topology_ml/3_training_validation/topogen_training/generate_materials.py", line 152, in main
+    df, metadata = generate_batch(batch_id, batch_size, generator)
+  File "/home/raviraja/ai_topology_ml/3_training_validation/topogen_training/generate_materials.py", line 57, in generate_batch
+    generator = SimpleTopoGenDiffusion()
+  File "/home/raviraja/ai_topology_ml/3_training_validation/topogen_training/../../2_model_development/topogen/diffusion_model.py", line 155, in __init__
+    self.register_buffer('betas', self.betas)
+  File "/home/raviraja/miniconda3/envs/qubittopoai/lib/python3.10/site-packages/torch/nn/modules/module.py", line 523, in register_buffer
+    raise KeyError("attribute '{}' already exists".format(name))
+KeyError: "attribute 'betas' already exists"
+Traceback (most recent call last):
+  File "/home/raviraja/ai_topology_ml/3_training_validation/topogen_training/generate_materials.py", line 152, in main
+    df, metadata = generate_batch(batch_id, batch_size, generator)
+  File "/home/raviraja/ai_topology_ml/3_training_validation/topogen_training/generate_materials.py", line 57, in generate_batch
+    generator = SimpleTopoGenDiffusion()
+  File "/home/raviraja/ai_topology_ml/3_training_validation/topogen_training/../../2_model_development/topogen/diffusion_model.py", line 155, in __init__
+    self.register_buffer('betas', self.betas)
+  File "/home/raviraja/miniconda3/envs/qubittopoai/lib/python3.10/site-packages/torch/nn/modules/module.py", line 523, in register_buffer
+    raise KeyError("attribute '{}' already exists".format(name))
+KeyError: "attribute 'betas' already exists"
+Traceback (most recent call last):
+  File "/home/raviraja/ai_topology_ml/3_training_validation/topogen_training/generate_materials.py", line 152, in main
+    df, metadata = generate_batch(batch_id, batch_size, generator)
+  File "/home/raviraja/ai_topology_ml/3_training_validation/topogen_training/generate_materials.py", line 57, in generate_batch
+    generator = SimpleTopoGenDiffusion()
+  File "/home/raviraja/ai_topology_ml/3_training_validation/topogen_training/../../2_model_development/topogen/diffusion_model.py", line 155, in __init__
+    self.register_buffer('betas', self.betas)
+  File "/home/raviraja/miniconda3/envs/qubittopoai/lib/python3.10/site-packages/torch/nn/modules/module.py", line 523, in register_buffer
+    raise KeyError("attribute '{}' already exists".format(name))
+KeyError: "attribute 'betas' already exists"
+Traceback (most recent call last):
+  File "/home/raviraja/ai_topology_ml/3_training_validation/topogen_training/generate_materials.py", line 152, in main
+    df, metadata = generate_batch(batch_id, batch_size, generator)
+  File "/home/raviraja/ai_topology_ml/3_training_validation/topogen_training/generate_materials.py", line 57, in generate_batch
+    generator = SimpleTopoGenDiffusion()
+  File "/home/raviraja/ai_topology_ml/3_training_validation/topogen_training/../../2_model_development/topogen/diffusion_model.py", line 155, in __init__
+    self.register_buffer('betas', self.betas)
+  File "/home/raviraja/miniconda3/envs/qubittopoai/lib/python3.10/site-packages/torch/nn/modules/module.py", line 523, in register_buffer
+    raise KeyError("attribute '{}' already exists".format(name))
+KeyError: "attribute 'betas' already exists"
+Traceback (most recent call last):
+  File "/home/raviraja/ai_topology_ml/3_training_validation/topogen_training/generate_materials.py", line 152, in main
+    df, metadata = generate_batch(batch_id, batch_size, generator)
+  File "/home/raviraja/ai_topology_ml/3_training_validation/topogen_training/generate_materials.py", line 57, in generate_batch
+    generator = SimpleTopoGenDiffusion()
+  File "/home/raviraja/ai_topology_ml/3_training_validation/topogen_training/../../2_model_development/topogen/diffusion_model.py", line 155, in __init__
+    self.register_buffer('betas', self.betas)
+  File "/home/raviraja/miniconda3/envs/qubittopoai/lib/python3.10/site-packages/torch/nn/modules/module.py", line 523, in register_buffer
+    raise KeyError("attribute '{}' already exists".format(name))
+KeyError: "attribute 'betas' already exists"
+Traceback (most recent call last):
+  File "/home/raviraja/ai_topology_ml/3_training_validation/topogen_training/generate_materials.py", line 152, in main
+    df, metadata = generate_batch(batch_id, batch_size, generator)
+  File "/home/raviraja/ai_topology_ml/3_training_validation/topogen_training/generate_materials.py", line 57, in generate_batch
+    generator = SimpleTopoGenDiffusion()
+  File "/home/raviraja/ai_topology_ml/3_training_validation/topogen_training/../../2_model_development/topogen/diffusion_model.py", line 155, in __init__
+    self.register_buffer('betas', self.betas)
+  File "/home/raviraja/miniconda3/envs/qubittopoai/lib/python3.10/site-packages/torch/nn/modules/module.py", line 523, in register_buffer
+    raise KeyError("attribute '{}' already exists".format(name))
+KeyError: "attribute 'betas' already exists"
+Traceback (most recent call last):
+  File "/home/raviraja/ai_topology_ml/3_training_validation/topogen_training/generate_materials.py", line 152, in main
+    df, metadata = generate_batch(batch_id, batch_size, generator)
+  File "/home/raviraja/ai_topology_ml/3_training_validation/topogen_training/generate_materials.py", line 57, in generate_batch
+    generator = SimpleTopoGenDiffusion()
+  File "/home/raviraja/ai_topology_ml/3_training_validation/topogen_training/../../2_model_development/topogen/diffusion_model.py", line 155, in __init__
+    self.register_buffer('betas', self.betas)
+  File "/home/raviraja/miniconda3/envs/qubittopoai/lib/python3.10/site-packages/torch/nn/modules/module.py", line 523, in register_buffer
+    raise KeyError("attribute '{}' already exists".format(name))
+KeyError: "attribute 'betas' already exists"
+Traceback (most recent call last):
+  File "/home/raviraja/ai_topology_ml/3_training_validation/topogen_training/generate_materials.py", line 152, in main
+    df, metadata = generate_batch(batch_id, batch_size, generator)
+  File "/home/raviraja/ai_topology_ml/3_training_validation/topogen_training/generate_materials.py", line 57, in generate_batch
+    generator = SimpleTopoGenDiffusion()
+  File "/home/raviraja/ai_topology_ml/3_training_validation/topogen_training/../../2_model_development/topogen/diffusion_model.py", line 155, in __init__
+    self.register_buffer('betas', self.betas)
+  File "/home/raviraja/miniconda3/envs/qubittopoai/lib/python3.10/site-packages/torch/nn/modules/module.py", line 523, in register_buffer
+    raise KeyError("attribute '{}' already exists".format(name))
+KeyError: "attribute 'betas' already exists"
+Traceback (most recent call last):
+  File "/home/raviraja/ai_topology_ml/3_training_validation/topogen_training/generate_materials.py", line 152, in main
+    df, metadata = generate_batch(batch_id, batch_size, generator)
+  File "/home/raviraja/ai_topology_ml/3_training_validation/topogen_training/generate_materials.py", line 57, in generate_batch
+    generator = SimpleTopoGenDiffusion()
+  File "/home/raviraja/ai_topology_ml/3_training_validation/topogen_training/../../2_model_development/topogen/diffusion_model.py", line 155, in __init__
+    self.register_buffer('betas', self.betas)
+  File "/home/raviraja/miniconda3/envs/qubittopoai/lib/python3.10/site-packages/torch/nn/modules/module.py", line 523, in register_buffer
+    raise KeyError("attribute '{}' already exists".format(name))
+KeyError: "attribute 'betas' already exists"
+Traceback (most recent call last):
+  File "/home/raviraja/ai_topology_ml/3_training_validation/topogen_training/generate_materials.py", line 152, in main
+    df, metadata = generate_batch(batch_id, batch_size, generator)
+  File "/home/raviraja/ai_topology_ml/3_training_validation/topogen_training/generate_materials.py", line 57, in generate_batch
+    generator = SimpleTopoGenDiffusion()
+  File "/home/raviraja/ai_topology_ml/3_training_validation/topogen_training/../../2_model_development/topogen/diffusion_model.py", line 155, in __init__
+    self.register_buffer('betas', self.betas)
+  File "/home/raviraja/miniconda3/envs/qubittopoai/lib/python3.10/site-packages/torch/nn/modules/module.py", line 523, in register_buffer
+    raise KeyError("attribute '{}' already exists".format(name))
+KeyError: "attribute 'betas' already exists"
+Traceback (most recent call last):
+  File "/home/raviraja/ai_topology_ml/3_training_validation/topogen_training/generate_materials.py", line 152, in main
+    df, metadata = generate_batch(batch_id, batch_size, generator)
+  File "/home/raviraja/ai_topology_ml/3_training_validation/topogen_training/generate_materials.py", line 57, in generate_batch
+    generator = SimpleTopoGenDiffusion()
+  File "/home/raviraja/ai_topology_ml/3_training_validation/topogen_training/../../2_model_development/topogen/diffusion_model.py", line 155, in __init__
+    self.register_buffer('betas', self.betas)
+  File "/home/raviraja/miniconda3/envs/qubittopoai/lib/python3.10/site-packages/torch/nn/modules/module.py", line 523, in register_buffer
+    raise KeyError("attribute '{}' already exists".format(name))
+KeyError: "attribute 'betas' already exists"
+Traceback (most recent call last):
+  File "/home/raviraja/ai_topology_ml/3_training_validation/topogen_training/generate_materials.py", line 152, in main
+    df, metadata = generate_batch(batch_id, batch_size, generator)
+  File "/home/raviraja/ai_topology_ml/3_training_validation/topogen_training/generate_materials.py", line 57, in generate_batch
+    generator = SimpleTopoGenDiffusion()
+  File "/home/raviraja/ai_topology_ml/3_training_validation/topogen_training/../../2_model_development/topogen/diffusion_model.py", line 155, in __init__
+    self.register_buffer('betas', self.betas)
+  File "/home/raviraja/miniconda3/envs/qubittopoai/lib/python3.10/site-packages/torch/nn/modules/module.py", line 523, in register_buffer
+    raise KeyError("attribute '{}' already exists".format(name))
+KeyError: "attribute 'betas' already exists"
+Traceback (most recent call last):
+  File "/home/raviraja/ai_topology_ml/3_training_validation/topogen_training/generate_materials.py", line 152, in main
+    df, metadata = generate_batch(batch_id, batch_size, generator)
+  File "/home/raviraja/ai_topology_ml/3_training_validation/topogen_training/generate_materials.py", line 57, in generate_batch
+    generator = SimpleTopoGenDiffusion()
+  File "/home/raviraja/ai_topology_ml/3_training_validation/topogen_training/../../2_model_development/topogen/diffusion_model.py", line 155, in __init__
+    self.register_buffer('betas', self.betas)
+  File "/home/raviraja/miniconda3/envs/qubittopoai/lib/python3.10/site-packages/torch/nn/modules/module.py", line 523, in register_buffer
+    raise KeyError("attribute '{}' already exists".format(name))
+KeyError: "attribute 'betas' already exists"
+Traceback (most recent call last):
+  File "/home/raviraja/ai_topology_ml/3_training_validation/topogen_training/generate_materials.py", line 152, in main
+    df, metadata = generate_batch(batch_id, batch_size, generator)
+  File "/home/raviraja/ai_topology_ml/3_training_validation/topogen_training/generate_materials.py", line 57, in generate_batch
+    generator = SimpleTopoGenDiffusion()
+  File "/home/raviraja/ai_topology_ml/3_training_validation/topogen_training/../../2_model_development/topogen/diffusion_model.py", line 155, in __init__
+    self.register_buffer('betas', self.betas)
+  File "/home/raviraja/miniconda3/envs/qubittopoai/lib/python3.10/site-packages/torch/nn/modules/module.py", line 523, in register_buffer
+    raise KeyError("attribute '{}' already exists".format(name))
+KeyError: "attribute 'betas' already exists"
+Traceback (most recent call last):
+  File "/home/raviraja/ai_topology_ml/3_training_validation/topogen_training/generate_materials.py", line 152, in main
+    df, metadata = generate_batch(batch_id, batch_size, generator)
+  File "/home/raviraja/ai_topology_ml/3_training_validation/topogen_training/generate_materials.py", line 57, in generate_batch
+    generator = SimpleTopoGenDiffusion()
+  File "/home/raviraja/ai_topology_ml/3_training_validation/topogen_training/../../2_model_development/topogen/diffusion_model.py", line 155, in __init__
+    self.register_buffer('betas', self.betas)
+  File "/home/raviraja/miniconda3/envs/qubittopoai/lib/python3.10/site-packages/torch/nn/modules/module.py", line 523, in register_buffer
+    raise KeyError("attribute '{}' already exists".format(name))
+KeyError: "attribute 'betas' already exists"
+Traceback (most recent call last):
+  File "/home/raviraja/ai_topology_ml/3_training_validation/topogen_training/generate_materials.py", line 152, in main
+    df, metadata = generate_batch(batch_id, batch_size, generator)
+  File "/home/raviraja/ai_topology_ml/3_training_validation/topogen_training/generate_materials.py", line 57, in generate_batch
+    generator = SimpleTopoGenDiffusion()
+  File "/home/raviraja/ai_topology_ml/3_training_validation/topogen_training/../../2_model_development/topogen/diffusion_model.py", line 155, in __init__
+    self.register_buffer('betas', self.betas)
+  File "/home/raviraja/miniconda3/envs/qubittopoai/lib/python3.10/site-packages/torch/nn/modules/module.py", line 523, in register_buffer
+    raise KeyError("attribute '{}' already exists".format(name))
+KeyError: "attribute 'betas' already exists"
+Traceback (most recent call last):
+  File "/home/raviraja/ai_topology_ml/3_training_validation/topogen_training/generate_materials.py", line 152, in main
+    df, metadata = generate_batch(batch_id, batch_size, generator)
+  File "/home/raviraja/ai_topology_ml/3_training_validation/topogen_training/generate_materials.py", line 57, in generate_batch
+    generator = SimpleTopoGenDiffusion()
+  File "/home/raviraja/ai_topology_ml/3_training_validation/topogen_training/../../2_model_development/topogen/diffusion_model.py", line 155, in __init__
+    self.register_buffer('betas', self.betas)
+  File "/home/raviraja/miniconda3/envs/qubittopoai/lib/python3.10/site-packages/torch/nn/modules/module.py", line 523, in register_buffer
+    raise KeyError("attribute '{}' already exists".format(name))
+KeyError: "attribute 'betas' already exists"
+Error generating batch 38: "attribute 'betas' already exists"
+
+========================================
+BATCH 40/100
+========================================
+Generating batch 39 with 10000 materials...
+Error generating batch 39: "attribute 'betas' already exists"
+
+========================================
+BATCH 41/100
+========================================
+Generating batch 40 with 10000 materials...
+Error generating batch 40: "attribute 'betas' already exists"
+
+========================================
+BATCH 42/100
+========================================
+Generating batch 41 with 10000 materials...
+Error generating batch 41: "attribute 'betas' already exists"
+
+========================================
+BATCH 43/100
+========================================
+Generating batch 42 with 10000 materials...
+Error generating batch 42: "attribute 'betas' already exists"
+
+========================================
+BATCH 44/100
+========================================
+Generating batch 43 with 10000 materials...
+Error generating batch 43: "attribute 'betas' already exists"
+
+========================================
+BATCH 45/100
+========================================
+Generating batch 44 with 10000 materials...
+Error generating batch 44: "attribute 'betas' already exists"
+
+========================================
+BATCH 46/100
+========================================
+Generating batch 45 with 10000 materials...
+Error generating batch 45: "attribute 'betas' already exists"
+
+========================================
+BATCH 47/100
+========================================
+Generating batch 46 with 10000 materials...
+Error generating batch 46: "attribute 'betas' already exists"
+
+========================================
+BATCH 48/100
+========================================
+Generating batch 47 with 10000 materials...
+Error generating batch 47: "attribute 'betas' already exists"
+
+========================================
+BATCH 49/100
+========================================
+Generating batch 48 with 10000 materials...
+Error generating batch 48: "attribute 'betas' already exists"
+
+========================================
+BATCH 50/100
+========================================
+Generating batch 49 with 10000 materials...
+Error generating batch 49: "attribute 'betas' already exists"
+
+========================================
+BATCH 51/100
+========================================
+Generating batch 50 with 10000 materials...
+Error generating batch 50: "attribute 'betas' already exists"
+
+========================================
+BATCH 52/100
+========================================
+Generating batch 51 with 10000 materials...
+Error generating batch 51: "attribute 'betas' already exists"
+
+========================================
+BATCH 53/100
+========================================
+Generating batch 52 with 10000 materials...
+Error generating batch 52: "attribute 'betas' already exists"
+
+========================================
+BATCH 54/100
+========================================
+Generating batch 53 with 10000 materials...
+Error generating batch 53: "attribute 'betas' already exists"
+
+========================================
+BATCH 55/100
+========================================
+Generating batch 54 with 10000 materials...
+Error generating batch 54: "attribute 'betas' already exists"
+
+========================================
+BATCH 56/100
+========================================
+Generating batch 55 with 10000 materials...
+Error generating batch 55: "attribute 'betas' already exists"
+
+========================================
+BATCH 57/100
+========================================
+Generating batch 56 with 10000 materials...
+Error generating batch 56: "attribute 'betas' already exists"
+
+========================================
+BATCH 58/100
+========================================
+Generating batch 57 with 10000 materials...
+Error generating batch 57: "attribute 'betas' already exists"
+
+========================================
+BATCH 59/100
+========================================
+Generating batch 58 with 10000 materials...
+Error generating batch 58: "attribute 'betas' already exists"
+
+========================================
+BATCH 60/100
+========================================
+Generating batch 59 with 10000 materials...
+Error generating batch 59: "attribute 'betas' already exists"
+
+========================================
+BATCH 61/100
+========================================
+Generating batch 60 with 10000 materials...
+Error generating batch 60: "attribute 'betas' already exists"
+
+========================================
+BATCH 62/100
+========================================
+Generating batch 61 with 10000 materials...
+Error generating batch 61: "attribute 'betas' already exists"
+
+========================================
+BATCH 63/100
+========================================
+Generating batch 62 with 10000 materials...
+Error generating batch 62: "attribute 'betas' already exists"
+
+========================================
+BATCH 64/100
+========================================
+Generating batch 63 with 10000 materials...
+Error generating batch 63: "attribute 'betas' already exists"
+
+========================================
+BATCH 65/100
+========================================
+Generating batch 64 with 10000 materials...
+Error generating batch 64: "attribute 'betas' already exists"
+
+========================================
+BATCH 66/100
+========================================
+Generating batch 65 with 10000 materials...
+Error generating batch 65: "attribute 'betas' already exists"
+
+========================================
+BATCH 67/100
+========================================
+Generating batch 66 with 10000 materials...
+Error generating batch 66: "attribute 'betas' already exists"
+
+========================================
+BATCH 68/100
+========================================
+Generating batch 67 with 10000 materials...
+Error generating batch 67: "attribute 'betas' already exists"
+
+========================================
+BATCH 69/100
+========================================
+Generating batch 68 with 10000 materials...
+Error generating batch 68: "attribute 'betas' already exists"
+
+========================================
+BATCH 70/100
+========================================
+Generating batch 69 with 10000 materials...
+Error generating batch 69: "attribute 'betas' already exists"
+
+========================================
+BATCH 71/100
+========================================
+Generating batch 70 with 10000 materials...
+Error generating batch 70: "attribute 'betas' already exists"
+
+========================================
+BATCH 72/100
+========================================
+Generating batch 71 with 10000 materials...
+Error generating batch 71: "attribute 'betas' already exists"
+
+========================================
+BATCH 73/100
+========================================
+Generating batch 72 with 10000 materials...
+Error generating batch 72: "attribute 'betas' already exists"
+
+========================================
+BATCH 74/100
+========================================
+Generating batch 73 with 10000 materials...
+Error generating batch 73: "attribute 'betas' already exists"
+
+========================================
+BATCH 75/100
+========================================
+Generating batch 74 with 10000 materials...
+Error generating batch 74: "attribute 'betas' already exists"
+
+========================================
+BATCH 76/100
+========================================
+Generating batch 75 with 10000 materials...
+Error generating batch 75: "attribute 'betas' already exists"
+
+========================================
+BATCH 77/100
+========================================
+Generating batch 76 with 10000 materials...
+Error generating batch 76: "attribute 'betas' already exists"
+
+========================================
+BATCH 78/100
+========================================
+Generating batch 77 with 10000 materials...
+Error generating batch 77: "attribute 'betas' already exists"
+
+========================================
+BATCH 79/100
+========================================
+Generating batch 78 with 10000 materials...
+Error generating batch 78: "attribute 'betas' already exists"
+
+========================================
+Traceback (most recent call last):
+  File "/home/raviraja/ai_topology_ml/3_training_validation/topogen_training/generate_materials.py", line 152, in main
+    df, metadata = generate_batch(batch_id, batch_size, generator)
+  File "/home/raviraja/ai_topology_ml/3_training_validation/topogen_training/generate_materials.py", line 57, in generate_batch
+    generator = SimpleTopoGenDiffusion()
+  File "/home/raviraja/ai_topology_ml/3_training_validation/topogen_training/../../2_model_development/topogen/diffusion_model.py", line 155, in __init__
+    self.register_buffer('betas', self.betas)
+  File "/home/raviraja/miniconda3/envs/qubittopoai/lib/python3.10/site-packages/torch/nn/modules/module.py", line 523, in register_buffer
+    raise KeyError("attribute '{}' already exists".format(name))
+KeyError: "attribute 'betas' already exists"
+Traceback (most recent call last):
+  File "/home/raviraja/ai_topology_ml/3_training_validation/topogen_training/generate_materials.py", line 152, in main
+    df, metadata = generate_batch(batch_id, batch_size, generator)
+  File "/home/raviraja/ai_topology_ml/3_training_validation/topogen_training/generate_materials.py", line 57, in generate_batch
+    generator = SimpleTopoGenDiffusion()
+  File "/home/raviraja/ai_topology_ml/3_training_validation/topogen_training/../../2_model_development/topogen/diffusion_model.py", line 155, in __init__
+    self.register_buffer('betas', self.betas)
+  File "/home/raviraja/miniconda3/envs/qubittopoai/lib/python3.10/site-packages/torch/nn/modules/module.py", line 523, in register_buffer
+    raise KeyError("attribute '{}' already exists".format(name))
+KeyError: "attribute 'betas' already exists"
+Traceback (most recent call last):
+  File "/home/raviraja/ai_topology_ml/3_training_validation/topogen_training/generate_materials.py", line 152, in main
+    df, metadata = generate_batch(batch_id, batch_size, generator)
+  File "/home/raviraja/ai_topology_ml/3_training_validation/topogen_training/generate_materials.py", line 57, in generate_batch
+    generator = SimpleTopoGenDiffusion()
+  File "/home/raviraja/ai_topology_ml/3_training_validation/topogen_training/../../2_model_development/topogen/diffusion_model.py", line 155, in __init__
+    self.register_buffer('betas', self.betas)
+  File "/home/raviraja/miniconda3/envs/qubittopoai/lib/python3.10/site-packages/torch/nn/modules/module.py", line 523, in register_buffer
+    raise KeyError("attribute '{}' already exists".format(name))
+KeyError: "attribute 'betas' already exists"
+Traceback (most recent call last):
+  File "/home/raviraja/ai_topology_ml/3_training_validation/topogen_training/generate_materials.py", line 152, in main
+    df, metadata = generate_batch(batch_id, batch_size, generator)
+  File "/home/raviraja/ai_topology_ml/3_training_validation/topogen_training/generate_materials.py", line 57, in generate_batch
+    generator = SimpleTopoGenDiffusion()
+  File "/home/raviraja/ai_topology_ml/3_training_validation/topogen_training/../../2_model_development/topogen/diffusion_model.py", line 155, in __init__
+    self.register_buffer('betas', self.betas)
+  File "/home/raviraja/miniconda3/envs/qubittopoai/lib/python3.10/site-packages/torch/nn/modules/module.py", line 523, in register_buffer
+    raise KeyError("attribute '{}' already exists".format(name))
+KeyError: "attribute 'betas' already exists"
+Traceback (most recent call last):
+  File "/home/raviraja/ai_topology_ml/3_training_validation/topogen_training/generate_materials.py", line 152, in main
+    df, metadata = generate_batch(batch_id, batch_size, generator)
+  File "/home/raviraja/ai_topology_ml/3_training_validation/topogen_training/generate_materials.py", line 57, in generate_batch
+    generator = SimpleTopoGenDiffusion()
+  File "/home/raviraja/ai_topology_ml/3_training_validation/topogen_training/../../2_model_development/topogen/diffusion_model.py", line 155, in __init__
+    self.register_buffer('betas', self.betas)
+  File "/home/raviraja/miniconda3/envs/qubittopoai/lib/python3.10/site-packages/torch/nn/modules/module.py", line 523, in register_buffer
+    raise KeyError("attribute '{}' already exists".format(name))
+KeyError: "attribute 'betas' already exists"
+Traceback (most recent call last):
+  File "/home/raviraja/ai_topology_ml/3_training_validation/topogen_training/generate_materials.py", line 152, in main
+    df, metadata = generate_batch(batch_id, batch_size, generator)
+  File "/home/raviraja/ai_topology_ml/3_training_validation/topogen_training/generate_materials.py", line 57, in generate_batch
+    generator = SimpleTopoGenDiffusion()
+  File "/home/raviraja/ai_topology_ml/3_training_validation/topogen_training/../../2_model_development/topogen/diffusion_model.py", line 155, in __init__
+    self.register_buffer('betas', self.betas)
+  File "/home/raviraja/miniconda3/envs/qubittopoai/lib/python3.10/site-packages/torch/nn/modules/module.py", line 523, in register_buffer
+    raise KeyError("attribute '{}' already exists".format(name))
+KeyError: "attribute 'betas' already exists"
+Traceback (most recent call last):
+  File "/home/raviraja/ai_topology_ml/3_training_validation/topogen_training/generate_materials.py", line 152, in main
+    df, metadata = generate_batch(batch_id, batch_size, generator)
+  File "/home/raviraja/ai_topology_ml/3_training_validation/topogen_training/generate_materials.py", line 57, in generate_batch
+    generator = SimpleTopoGenDiffusion()
+  File "/home/raviraja/ai_topology_ml/3_training_validation/topogen_training/../../2_model_development/topogen/diffusion_model.py", line 155, in __init__
+    self.register_buffer('betas', self.betas)
+  File "/home/raviraja/miniconda3/envs/qubittopoai/lib/python3.10/site-packages/torch/nn/modules/module.py", line 523, in register_buffer
+    raise KeyError("attribute '{}' already exists".format(name))
+KeyError: "attribute 'betas' already exists"
+Traceback (most recent call last):
+  File "/home/raviraja/ai_topology_ml/3_training_validation/topogen_training/generate_materials.py", line 152, in main
+    df, metadata = generate_batch(batch_id, batch_size, generator)
+  File "/home/raviraja/ai_topology_ml/3_training_validation/topogen_training/generate_materials.py", line 57, in generate_batch
+    generator = SimpleTopoGenDiffusion()
+  File "/home/raviraja/ai_topology_ml/3_training_validation/topogen_training/../../2_model_development/topogen/diffusion_model.py", line 155, in __init__
+    self.register_buffer('betas', self.betas)
+  File "/home/raviraja/miniconda3/envs/qubittopoai/lib/python3.10/site-packages/torch/nn/modules/module.py", line 523, in register_buffer
+    raise KeyError("attribute '{}' already exists".format(name))
+KeyError: "attribute 'betas' already exists"
+Traceback (most recent call last):
+  File "/home/raviraja/ai_topology_ml/3_training_validation/topogen_training/generate_materials.py", line 152, in main
+    df, metadata = generate_batch(batch_id, batch_size, generator)
+  File "/home/raviraja/ai_topology_ml/3_training_validation/topogen_training/generate_materials.py", line 57, in generate_batch
+    generator = SimpleTopoGenDiffusion()
+  File "/home/raviraja/ai_topology_ml/3_training_validation/topogen_training/../../2_model_development/topogen/diffusion_model.py", line 155, in __init__
+    self.register_buffer('betas', self.betas)
+  File "/home/raviraja/miniconda3/envs/qubittopoai/lib/python3.10/site-packages/torch/nn/modules/module.py", line 523, in register_buffer
+    raise KeyError("attribute '{}' already exists".format(name))
+KeyError: "attribute 'betas' already exists"
+Traceback (most recent call last):
+  File "/home/raviraja/ai_topology_ml/3_training_validation/topogen_training/generate_materials.py", line 152, in main
+    df, metadata = generate_batch(batch_id, batch_size, generator)
+  File "/home/raviraja/ai_topology_ml/3_training_validation/topogen_training/generate_materials.py", line 57, in generate_batch
+    generator = SimpleTopoGenDiffusion()
+  File "/home/raviraja/ai_topology_ml/3_training_validation/topogen_training/../../2_model_development/topogen/diffusion_model.py", line 155, in __init__
+    self.register_buffer('betas', self.betas)
+  File "/home/raviraja/miniconda3/envs/qubittopoai/lib/python3.10/site-packages/torch/nn/modules/module.py", line 523, in register_buffer
+    raise KeyError("attribute '{}' already exists".format(name))
+KeyError: "attribute 'betas' already exists"
+Traceback (most recent call last):
+  File "/home/raviraja/ai_topology_ml/3_training_validation/topogen_training/generate_materials.py", line 152, in main
+    df, metadata = generate_batch(batch_id, batch_size, generator)
+  File "/home/raviraja/ai_topology_ml/3_training_validation/topogen_training/generate_materials.py", line 57, in generate_batch
+    generator = SimpleTopoGenDiffusion()
+  File "/home/raviraja/ai_topology_ml/3_training_validation/topogen_training/../../2_model_development/topogen/diffusion_model.py", line 155, in __init__
+    self.register_buffer('betas', self.betas)
+  File "/home/raviraja/miniconda3/envs/qubittopoai/lib/python3.10/site-packages/torch/nn/modules/module.py", line 523, in register_buffer
+    raise KeyError("attribute '{}' already exists".format(name))
+KeyError: "attribute 'betas' already exists"
+Traceback (most recent call last):
+  File "/home/raviraja/ai_topology_ml/3_training_validation/topogen_training/generate_materials.py", line 152, in main
+    df, metadata = generate_batch(batch_id, batch_size, generator)
+  File "/home/raviraja/ai_topology_ml/3_training_validation/topogen_training/generate_materials.py", line 57, in generate_batch
+    generator = SimpleTopoGenDiffusion()
+  File "/home/raviraja/ai_topology_ml/3_training_validation/topogen_training/../../2_model_development/topogen/diffusion_model.py", line 155, in __init__
+    self.register_buffer('betas', self.betas)
+  File "/home/raviraja/miniconda3/envs/qubittopoai/lib/python3.10/site-packages/torch/nn/modules/module.py", line 523, in register_buffer
+    raise KeyError("attribute '{}' already exists".format(name))
+KeyError: "attribute 'betas' already exists"
+Traceback (most recent call last):
+  File "/home/raviraja/ai_topology_ml/3_training_validation/topogen_training/generate_materials.py", line 152, in main
+    df, metadata = generate_batch(batch_id, batch_size, generator)
+  File "/home/raviraja/ai_topology_ml/3_training_validation/topogen_training/generate_materials.py", line 57, in generate_batch
+    generator = SimpleTopoGenDiffusion()
+  File "/home/raviraja/ai_topology_ml/3_training_validation/topogen_training/../../2_model_development/topogen/diffusion_model.py", line 155, in __init__
+    self.register_buffer('betas', self.betas)
+  File "/home/raviraja/miniconda3/envs/qubittopoai/lib/python3.10/site-packages/torch/nn/modules/module.py", line 523, in register_buffer
+    raise KeyError("attribute '{}' already exists".format(name))
+KeyError: "attribute 'betas' already exists"
+Traceback (most recent call last):
+  File "/home/raviraja/ai_topology_ml/3_training_validation/topogen_training/generate_materials.py", line 152, in main
+    df, metadata = generate_batch(batch_id, batch_size, generator)
+  File "/home/raviraja/ai_topology_ml/3_training_validation/topogen_training/generate_materials.py", line 57, in generate_batch
+    generator = SimpleTopoGenDiffusion()
+  File "/home/raviraja/ai_topology_ml/3_training_validation/topogen_training/../../2_model_development/topogen/diffusion_model.py", line 155, in __init__
+    self.register_buffer('betas', self.betas)
+  File "/home/raviraja/miniconda3/envs/qubittopoai/lib/python3.10/site-packages/torch/nn/modules/module.py", line 523, in register_buffer
+    raise KeyError("attribute '{}' already exists".format(name))
+KeyError: "attribute 'betas' already exists"
+Traceback (most recent call last):
+  File "/home/raviraja/ai_topology_ml/3_training_validation/topogen_training/generate_materials.py", line 152, in main
+    df, metadata = generate_batch(batch_id, batch_size, generator)
+  File "/home/raviraja/ai_topology_ml/3_training_validation/topogen_training/generate_materials.py", line 57, in generate_batch
+    generator = SimpleTopoGenDiffusion()
+  File "/home/raviraja/ai_topology_ml/3_training_validation/topogen_training/../../2_model_development/topogen/diffusion_model.py", line 155, in __init__
+    self.register_buffer('betas', self.betas)
+  File "/home/raviraja/miniconda3/envs/qubittopoai/lib/python3.10/site-packages/torch/nn/modules/module.py", line 523, in register_buffer
+    raise KeyError("attribute '{}' already exists".format(name))
+KeyError: "attribute 'betas' already exists"
+Traceback (most recent call last):
+  File "/home/raviraja/ai_topology_ml/3_training_validation/topogen_training/generate_materials.py", line 152, in main
+    df, metadata = generate_batch(batch_id, batch_size, generator)
+  File "/home/raviraja/ai_topology_ml/3_training_validation/topogen_training/generate_materials.py", line 57, in generate_batch
+    generator = SimpleTopoGenDiffusion()
+  File "/home/raviraja/ai_topology_ml/3_training_validation/topogen_training/../../2_model_development/topogen/diffusion_model.py", line 155, in __init__
+    self.register_buffer('betas', self.betas)
+  File "/home/raviraja/miniconda3/envs/qubittopoai/lib/python3.10/site-packages/torch/nn/modules/module.py", line 523, in register_buffer
+    raise KeyError("attribute '{}' already exists".format(name))
+KeyError: "attribute 'betas' already exists"
+Traceback (most recent call last):
+  File "/home/raviraja/ai_topology_ml/3_training_validation/topogen_training/generate_materials.py", line 152, in main
+    df, metadata = generate_batch(batch_id, batch_size, generator)
+  File "/home/raviraja/ai_topology_ml/3_training_validation/topogen_training/generate_materials.py", line 57, in generate_batch
+    generator = SimpleTopoGenDiffusion()
+  File "/home/raviraja/ai_topology_ml/3_training_validation/topogen_training/../../2_model_development/topogen/diffusion_model.py", line 155, in __init__
+    self.register_buffer('betas', self.betas)
+  File "/home/raviraja/miniconda3/envs/qubittopoai/lib/python3.10/site-packages/torch/nn/modules/module.py", line 523, in register_buffer
+    raise KeyError("attribute '{}' already exists".format(name))
+KeyError: "attribute 'betas' already exists"
+Traceback (most recent call last):
+  File "/home/raviraja/ai_topology_ml/3_training_validation/topogen_training/generate_materials.py", line 152, in main
+    df, metadata = generate_batch(batch_id, batch_size, generator)
+  File "/home/raviraja/ai_topology_ml/3_training_validation/topogen_training/generate_materials.py", line 57, in generate_batch
+    generator = SimpleTopoGenDiffusion()
+  File "/home/raviraja/ai_topology_ml/3_training_validation/topogen_training/../../2_model_development/topogen/diffusion_model.py", line 155, in __init__
+    self.register_buffer('betas', self.betas)
+  File "/home/raviraja/miniconda3/envs/qubittopoai/lib/python3.10/site-packages/torch/nn/modules/module.py", line 523, in register_buffer
+    raise KeyError("attribute '{}' already exists".format(name))
+KeyError: "attribute 'betas' already exists"
+Traceback (most recent call last):
+  File "/home/raviraja/ai_topology_ml/3_training_validation/topogen_training/generate_materials.py", line 152, in main
+    df, metadata = generate_batch(batch_id, batch_size, generator)
+  File "/home/raviraja/ai_topology_ml/3_training_validation/topogen_training/generate_materials.py", line 57, in generate_batch
+    generator = SimpleTopoGenDiffusion()
+  File "/home/raviraja/ai_topology_ml/3_training_validation/topogen_training/../../2_model_development/topogen/diffusion_model.py", line 155, in __init__
+    self.register_buffer('betas', self.betas)
+  File "/home/raviraja/miniconda3/envs/qubittopoai/lib/python3.10/site-packages/torch/nn/modules/module.py", line 523, in register_buffer
+    raise KeyError("attribute '{}' already exists".format(name))
+KeyError: "attribute 'betas' already exists"
+Traceback (most recent call last):
+  File "/home/raviraja/ai_topology_ml/3_training_validation/topogen_training/generate_materials.py", line 152, in main
+    df, metadata = generate_batch(batch_id, batch_size, generator)
+  File "/home/raviraja/ai_topology_ml/3_training_validation/topogen_training/generate_materials.py", line 57, in generate_batch
+    generator = SimpleTopoGenDiffusion()
+  File "/home/raviraja/ai_topology_ml/3_training_validation/topogen_training/../../2_model_development/topogen/diffusion_model.py", line 155, in __init__
+    self.register_buffer('betas', self.betas)
+  File "/home/raviraja/miniconda3/envs/qubittopoai/lib/python3.10/site-packages/torch/nn/modules/module.py", line 523, in register_buffer
+    raise KeyError("attribute '{}' already exists".format(name))
+KeyError: "attribute 'betas' already exists"
+Traceback (most recent call last):
+  File "/home/raviraja/ai_topology_ml/3_training_validation/topogen_training/generate_materials.py", line 152, in main
+    df, metadata = generate_batch(batch_id, batch_size, generator)
+  File "/home/raviraja/ai_topology_ml/3_training_validation/topogen_training/generate_materials.py", line 57, in generate_batch
+    generator = SimpleTopoGenDiffusion()
+  File "/home/raviraja/ai_topology_ml/3_training_validation/topogen_training/../../2_model_development/topogen/diffusion_model.py", line 155, in __init__
+    self.register_buffer('betas', self.betas)
+  File "/home/raviraja/miniconda3/envs/qubittopoai/lib/python3.10/site-packages/torch/nn/modules/module.py", line 523, in register_buffer
+    raise KeyError("attribute '{}' already exists".format(name))
+KeyError: "attribute 'betas' already exists"
+BATCH 80/100
+========================================
+Generating batch 79 with 10000 materials...
+Error generating batch 79: "attribute 'betas' already exists"
+
+========================================
+BATCH 81/100
+========================================
+Generating batch 80 with 10000 materials...
+Error generating batch 80: "attribute 'betas' already exists"
+
+========================================
+BATCH 82/100
+========================================
+Generating batch 81 with 10000 materials...
+Error generating batch 81: "attribute 'betas' already exists"
+
+========================================
+BATCH 83/100
+========================================
+Generating batch 82 with 10000 materials...
+Error generating batch 82: "attribute 'betas' already exists"
+
+========================================
+BATCH 84/100
+========================================
+Generating batch 83 with 10000 materials...
+Error generating batch 83: "attribute 'betas' already exists"
+
+========================================
+BATCH 85/100
+========================================
+Generating batch 84 with 10000 materials...
+Error generating batch 84: "attribute 'betas' already exists"
+
+========================================
+BATCH 86/100
+========================================
+Generating batch 85 with 10000 materials...
+Error generating batch 85: "attribute 'betas' already exists"
+
+========================================
+BATCH 87/100
+========================================
+Generating batch 86 with 10000 materials...
+Error generating batch 86: "attribute 'betas' already exists"
+
+========================================
+BATCH 88/100
+========================================
+Generating batch 87 with 10000 materials...
+Error generating batch 87: "attribute 'betas' already exists"
+
+========================================
+BATCH 89/100
+========================================
+Generating batch 88 with 10000 materials...
+Error generating batch 88: "attribute 'betas' already exists"
+
+========================================
+BATCH 90/100
+========================================
+Generating batch 89 with 10000 materials...
+Error generating batch 89: "attribute 'betas' already exists"
+
+========================================
+BATCH 91/100
+========================================
+Generating batch 90 with 10000 materials...
+Error generating batch 90: "attribute 'betas' already exists"
+
+========================================
+BATCH 92/100
+========================================
+Generating batch 91 with 10000 materials...
+Error generating batch 91: "attribute 'betas' already exists"
+
+========================================
+BATCH 93/100
+========================================
+Generating batch 92 with 10000 materials...
+Error generating batch 92: "attribute 'betas' already exists"
+
+========================================
+BATCH 94/100
+========================================
+Generating batch 93 with 10000 materials...
+Error generating batch 93: "attribute 'betas' already exists"
+
+========================================
+BATCH 95/100
+========================================
+Generating batch 94 with 10000 materials...
+Error generating batch 94: "attribute 'betas' already exists"
+
+========================================
+BATCH 96/100
+========================================
+Generating batch 95 with 10000 materials...
+Error generating batch 95: "attribute 'betas' already exists"
+
+========================================
+BATCH 97/100
+========================================
+Generating batch 96 with 10000 materials...
+Error generating batch 96: "attribute 'betas' already exists"
+
+========================================
+BATCH 98/100
+========================================
+Generating batch 97 with 10000 materials...
+Error generating batch 97: "attribute 'betas' already exists"
+
+========================================
+BATCH 99/100
+========================================
+Generating batch 98 with 10000 materials...
+Error generating batch 98: "attribute 'betas' already exists"
+
+========================================
+BATCH 100/100
+========================================
+Generating batch 99 with 10000 materials...
+Error generating batch 99: "attribute 'betas' already exists"
+
+============================================================
+GENERATION COMPLETE
+============================================================
+
+✅ Material generation complete!

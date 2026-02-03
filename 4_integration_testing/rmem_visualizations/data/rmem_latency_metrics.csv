@@ -1,0 +1,5 @@
+Metric,Value,Target,Status
+Mean inference time,14.6 ms,<50 ms,✓ Achieved
+P99 inference time,33.9 ms,<50 ms,✓ Achieved
+GPU memory,1849 MB,<2000 MB,✓ Achieved
+Throughput,89 seq/s,>50 seq/s,✓ Achieved
